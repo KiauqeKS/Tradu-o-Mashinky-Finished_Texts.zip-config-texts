@@ -1,0 +1,2752 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources name="0BR2F01C" caption="Português Brasileiro" icon="FBCC4BEF">
+    <string name="00000000">"-- Texto não definido --"</string>
+    <string name="00AA2000">"\bNão tem dinheiro suficiente?\b
+
+Se você tem pouco dinheiro, você pode pedir um pouco emprestado clicando em \i3C98A8F0 no canto inferior esquerdo da tela."</string>
+    <string name="00AA2010">"Dinheiro insuficiente?"</string>
+    <string name="00AA2020">"Clique em OK"</string>
+    <string name="00AAA020">"Progresso: %0 / %1"</string>
+    <string name="00AAA021">"Colete sua recompensa"</string>
+    <string name="00AAAA01">"%0
+ +%1"</string>
+    <string name="00AAAFF1">"%0 / %1  %2
+%3 / %4  %5"</string>
+    <string name="00C14924">"Espaço extra para armazenamento de carvão minerado. Velocidade de produção aumentada em 50%."</string>
+    <string name="01238F50">"Configuração de transparência"</string>
+    <string name="01401230">"Números da propriedade"</string>
+    <string name="0175F55B">"Densidade das cidades"</string>
+    <string name="0188AD15">"Instalações básicas de manuseio de carga."</string>
+    <string name="019C5397">"Hotel"</string>
+    <string name="01AAAA00">"%0 %2
+ +%1   +%3"</string>
+    <string name="02414249">"Menu principal"</string>
+    <string name="0303CC00">"Configurações de controles"</string>
+    <string name="030CBBDE">"Oficina de móveis"</string>
+    <string name="034A9338">"Veículos transparentes"</string>
+    <string name="039C8270">"Descarregando"</string>
+    <string name="03FED039">"Veículos comprados e vendidos"</string>
+    <string name="043BCA75">"Usado para fazer carvão queimando
+madeira sem oxigênio."</string>
+    <string name="04750701">"Pausar"</string>
+    <string name="04D77988">"Um armazém que permite
+maior capacidade de armazenamento de matérias-primas
+e produtos."</string>
+    <string name="05EE743F">"Extensões"</string>
+    <string name="0623CBCC">"Restaurante"</string>
+    <string name="06500832">"Aumento da capacidade de estoque
+melhora a produção"</string>
+    <string name="06A5739A">"Mina de urânio"</string>
+    <string name="078DDBA1">"Restaurante"</string>
+    <string name="07CBA052">"Ilhas"</string>
+    <string name="07CBA05A">"Gerar novo mapa"</string>
+    <string name="07FAF020">"Recompensa"</string>
+    <string name="080ADD08">"Tutorial"</string>
+    <string name="080ADD09">"Ativa o tutorial no início do jogo."</string>
+    <string name="088F91A1">"Anterior"</string>
+    <string name="089033DF">"Despesas e Receitas de Infraestrutura"</string>
+    <string name="08ADD10E">"Extensão de depósito. Desenhe escritórios centrais para que seus engenheiros projetem novas locomotivas. Desbloqueia locomotivas a vapor ainda maiores do 3º estágio."</string>
+    <string name="08CD1CFC">"Apenas um depósito"</string>
+    <string name="0BA45800">"Passageiros"</string>
+    <string name="0BA45801">"Correio"</string>
+    <string name="0BA45802">"Óleo"</string>
+    <string name="0BA45803">"Urânio"</string>
+    <string name="0BA45804">"Toras"</string>
+    <string name="0BA45805">"Madeira"</string>
+    <string name="0BA45806">"Diesel"</string>
+    <string name="0BA45807">"Minério de ferro"</string>
+    <string name="0BA45808">"Carvão"</string>
+    <string name="0BA45809">"Paralelepípedo"</string>
+    <string name="0BA4580A">"Ferro"</string>
+    <string name="0BA4580B">"Aço"</string>
+    <string name="0BA4580C">"Supercondutores"</string>
+    <string name="0BA4580D">"Cimento"</string>
+    <string name="0BA4580E">"Areia"</string>
+    <string name="0BA4580F">"Ouro"</string>
+    <string name="0BA45900">"Dinheiro"</string>
+    <string name="0BA45901">"Madeira"</string>
+    <string name="0BA45902">"Carvão"</string>
+    <string name="0BA45903">"Ferro"</string>
+    <string name="0BA45904">"Diesel"</string>
+    <string name="0BA45905">"Aço"</string>
+    <string name="0BA45906">"Energia"</string>
+    <string name="0BA45907">"Cimento"</string>
+    <string name="0BA45908">"Supercondutores"</string>
+    <string name="0CD60B0F">"Capacidade"</string>
+    <string name="0CDDB245">"Muito próximo de outro depósito"</string>
+    <string name="0D52EFD4">"Mudar velocidade do jogo"</string>
+    <string name="0D60ABA6">"Descarregar
+Adicione este comando após uma estação para forçar o trem a descarregar, mesmo que a estação não aceite sua carga. Isso é útil para estações onde trens transferem carga entre si."</string>
+    <string name="0D97427C">"Graças ao estacionamento da estação, pessoas de áreas distantes também podem usar esta estação."</string>
+    <string name="0D9AC901">"Passarela"</string>
+    <string name="0DE9BB73">"Plataforma elevada"</string>
+    <string name="0E0B11DD">"Armazenamento de produtos"</string>
+    <string name="0E31A76A">"Velocidade"</string>
+    <string name="0F065011">"$"</string>
+    <string name="10C0AB17">"Suportes de madeira nos túneis permitem mineração mais rápida, aumentando a produção de carvão."</string>
+    <string name="10DDEF10">"\bControle da câmera\b
+
+Ótimo. Agora que sabemos como girar, vamos tentar \hmover a câmera\h.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Pressione e segure \h[botão direito do mouse]\h e mova o mouse para mover a câmera, ou você também pode usar \h[setas do teclado]\h ou \h[W,S,A,D]\h.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 4/5
++ 30 \i3C98A8F0"</string>
+    <string name="111111CC">"\bPrimeira linha\b
+
+Construa um depósito na área destacada. Quando escolher um local adequado, gire o depósito para que ele se conecte à sua linha ferroviária.
+
+Não se esqueça, se precisar, você pode usar \i9862ABCC \i1A49118F \i516EE71F.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hColoque o depósito\h no mapa clicando no \h[botão esquerdo do mouse]\h. Gire o depósito usando o \h[botão do meio do mouse]\h  
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 3/8
++ 40 \i3C98A8F0"</string>
+    <string name="118833CB">"\bPrimeira linha\b
+
+Perfeito! Agora escolha a aba \hvagões\h.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hAbra\h a aba \hvagões\h. É o ícone destacado \i8DF01ACB \hna janela do depósito\h.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 6/8
++ 40 \i3C98A8F0"</string>
+    <string name="118833CC">"\bPrimeira linha\b
+
+Em linhas simples com duas estações, os trens podem calcular rotas automaticamente de acordo com os vagões anexados, então por enquanto você só precisa iniciar seu novo trem.
+
+Vai levar alguns segundos para aquecer, solte os freios e mova-se!
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hClique em \i116D2249 Iniciar\h para iniciar o trem.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 7/8
++ 40 \i3C98A8F0
+"</string>
+    <string name="11B6339B">"Tokens insuficientes"</string>
+    <string name="11B737A4">"Iniciar"</string>
+    <string name="1230CCF0">"Baixo"</string>
+    <string name="1230CCF1">"Padrão"</string>
+    <string name="1230CCF2">"Alto"</string>
+    <string name="1230CCFC">"Custo de combustível"</string>
+    <string name="1230CCFD">"Multiplicador para o custo de combustível. Um multiplicador mais alto torna o custo operacional de cada trem mais caro."</string>
+    <string name="123852AA">"no sinal vermelho"</string>
+    <string name="123BBCD4">"\bControle da câmera\b
+
+Ótimo! Agora... Vamos \hazoom\h novamente.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Aproxime usando \h[roda do mouse para cima]\h
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 2/5
++ 30 \i3C98A8F0"</string>
+    <string name="123FFFCD">"Aberração cromática"</string>
+    <string name="12446190">"Voltar"</string>
+    <string name="127F1D4C">"Pontes transparentes"</string>
+    <string name="1285ACFC">"Reverter quando
+    a ladeira for muito íngreme"</string>
+    <string name="12887FCC">"Escritório de projeto"</string>
+    <string name="128E7CC6">"Ponte"</string>
+    <string name="12A00010">"Idade do Vapor Inicial"</string>
+    <string name="12A00020">"Pesquisa: %0 %
+Ano: %1/%2/%3"</string>
+    <string name="12A00021">"Pesquisa: %0 %"</string>
+    <string name="12A00022">"Ano: %0/%1/%2 - %3/%4/%5"</string>
+    <string name="12A10000">"\bPrimeiros passageiros\b
+
+Esta é uma oportunidade única para sua empresa! Não há praticamente infraestrutura de transporte aqui. Você deve aproveitar isso.
+
+Acredito que o melhor seria começar transportando passageiros. É uma maneira barata de ganhar dinheiro e iniciar sua empresa.
+
+Abner Doublebuy
+Consultor    
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Transporte %1\i1BE1510B passageiros para qualquer cidade
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: %0/%1
+Recompensa: %2%3"</string>
+    <string name="12A10001">"\bPrimeiros passageiros\b
+
+Continue assim! O governo também está interessado em expandir a infraestrutura, portanto recebemos uma pequena quantia em dinheiro. Você pode investir na expansão da rede de transporte ou procurar outras fontes de renda, como transporte de toras e carvão.
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Transporte %0 passageiros para qualquer cidade
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A10010">"Primeiros passageiros"</string>
+    <string name="12A10020">"Progresso: %0 / %1"</string>
+    <string name="12A10021">"Colete sua recompensa"</string>
+    <string name="12A20000">"\bEntrega de toras\b
+
+Deixe-me me apresentar. Sou Jack Tamiel, da LMBR Deputy Co. Nossa empresa planeja investir no desenvolvimento da indústria local. É por isso que entrei em contato.
+
+Primeiro, precisamos entregar toras às nossas serrarias. As florestas estão ao redor, então você não terá problemas em encontrá-las. Se tiver sucesso, pagaremos bem e poderemos ter mais trabalho para você!
+
+Jack Tamiel
+Representante de vendas
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 toras (para qualquer serraria)
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2  %3"</string>
+    <string name="12A20001">"\bEntrega de toras\b
+
+Muito bem! Suas entregas estão fazendo toda a diferença! Nossas serrarias já estão produzindo madeira e nossos armazéns estão enchendo.
+
+Conforme combinado, aqui está sua recompensa.
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Entregue %0 toras para qualquer serraria.
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A20010">"Entrega de toras"</string>
+    <string name="12A20020">"Progresso: %0 / %1"</string>
+    <string name="12A20021">"Colete sua recompensa:"</string>
+    <string name="12A20030">"%0
+ +%1"</string>
+    <string name="12A30000">"\bEntrega de madeira\b
+
+Está tudo indo muito bem! Nossos chefes estão felizes, e isso é bastante raro. Espero que continue assim por muito tempo.
+
+Se estiver interessado, tenho outra oferta para você. Nossas serrarias estão produzindo mais madeira do que nossas carroças conseguem transportar e nossos armazéns estão quase cheios! Precisamos que você conecte nossas serrarias e oficinas locais por trilhos para acelerar o transporte.
+
+Jack Tamiel
+Representante de vendas
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 unidades de madeira para qualquer oficina.
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2 \i3C98A8F0  %3 \i98A68565"</string>
+    <string name="12A30001">"\bEntrega de madeira\b
+
+Uau, você salvou meu bacon! E também o do dono da minha empresa!
+
+Fico feliz que tenhamos encontrado um parceiro de negócios tão confiável.
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Entregue %0 madeira para qualquer oficina.
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A30010">"Entrega de madeira"</string>
+    <string name="12A30020">"Progresso: %0 / %1"</string>
+    <string name="12A30021">"Colete sua recompensa:"</string>
+    <string name="12A40000">"\bEntrega de carvão\b
+
+Sou um homem ocupado, não tenho tempo para brincadeiras.
+
+A demanda de carvão das oficinas está aumentando. Tenho várias minas com veios ricos. Quero que você transporte o carvão o mais rápido possível. Não me importa como. Você não vai se arrepender.
+
+Comece logo.
+(Ele murmurou algo e saiu)
+
+Ferruccio Baloni
+Lobbyista
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 unidades de carvão para qualquer oficina.
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2  %3"</string>
+    <string name="12A40001">"\bEntrega de carvão\b
+
+Eu não esperava que uma empresa tão pequena lidasse com isso tão rapidamente, mas tudo bem. Agora pegue sua recompensa e suma da minha frente.
+
+Ferruccio Baloni
+Lobbyista
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Entregue %0 unidades de carvão para qualquer oficina.
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A40010">"Entrega de carvão"</string>
+    <string name="12A40020">"Progresso: %0 / %1"</string>
+    <string name="12A40021">"Coletar sua recompensa:"</string>
+    <string name="12A50000">"\bSubsídio\b
+
+O Ministério da Indústria e Comércio está oferecendo subsídios para que empresas de médio porte cresçam. No momento, somos pequenos demais. Para conseguir, precisamos possuir pelo menos %1 veículos. Caso contrário, vão achar que somos apenas algumas pessoas em um armário.
+
+Se fizermos isso, talvez tenhamos mais oportunidades de subsídios no futuro também.
+
+Peter Eteborrow
+Consultor de Subsídios
+
+
+\c484539\bRequirement:\b\c
+\iDEAFDEAF
+Possuir pelo menos %1 veículos
+Progresso: %0 / %1
+
+\c484539\bReward:\c\b
+\iDEAFDEAF
+%2  %3"</string>
+    <string name="12A50001">"\bSubsídio\b
+
+Ótimo! Conseguimos o subsídio! Vá em frente e colete-o.
+
+
+\c484539\bRequirement satisfied:\b\c
+\iDEAFDEAF
+Possuir pelo menos %0 veículos
+
+\c484539\bCollect your reward:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A50010">"Subsídio"</string>
+    <string name="12A50020">"Progresso: %0 / %1 trens"</string>
+    <string name="12A50021">"Coletar sua recompensa"</string>
+    <string name="12A60000">"\bHora de progredir\b
+
+Chefe,
+
+Precisamos realmente investir nas instalações de nossas estações. Temos apenas uma grua, então o tempo de carga e descarga de mercadorias é extremamente lento. As pessoas não têm onde sentar nas nossas salas de espera e têm que usar um banheiro externo! Precisamos fazer algo a respeito.
+
+Eric Perkins
+Engenheiro Técnico
+
+
+\c484539\bRequirement:\b\c
+\iDEAFDEAF
+Construir pelo menos %1 extensões de estação
+Progresso: %0 / %1
+
+\c484539\bReward:\c\b
+\iDEAFDEAF
+%2 \i98A68565  %3 \i3C98A8F0"</string>
+    <string name="12A60001">"\bHora de progredir\b
+
+Fico feliz que você levou meus comentários a sério. Nossos passageiros estão muito mais felizes e agora podemos carregar e descarregar nossas mercadorias muito mais rápido.
+
+\c484539\bRequirement satisfied:\b\c
+\iDEAFDEAF
+Construir pelo menos %0 extensões de estação 
+
+\c484539\bCollect your reward:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A60010">"Hora de progredir"</string>
+    <string name="12A60020">"Progresso: %0 / %1"</string>
+    <string name="12A60021">"Coletar sua recompensa"</string>
+    <string name="12A80000">"\bConstrução de trilhos\b
+
+A região onde nos estabelecemos aderiu a um programa do governo para subsidiar a construção de infraestrutura ferroviária. Este dinheiro extra é mais uma ótima oportunidade para expandirmos nossa rede.
+
+Peter Eteborrow
+Consultor de Subsídios
+
+
+\c484539\bRequirement:\b\c
+\iDEAFDEAF
+Construir %1 trechos de trilho
+Progresso: %0 / %1
+
+\c484539\bReward:\c\b
+\iDEAFDEAF
+%2  %3"</string>
+    <string name="12A80001">"\bConstrução de trilhos\b
+
+Expandir nossa rede foi caro, mas valeu a pena. Além de receber muitos subsídios do governo local, também expandimos a empresa.
+
+   
+\c484539\bRequirement satisfied:\b\c
+\iDEAFDEAF
+Construir %0 trechos de trilho 
+
+\c484539\bCollect your reward:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A80010">"Construção de trilhos"</string>
+    <string name="12A80020">"Progresso: %0 / %1"</string>
+    <string name="12A80021">"Coletar sua recompensa:"</string>
+    <string name="12A90000">"\bDesmatamento\b
+
+Olá,
+
+Estou entrando em contato com você e sua empresa porque preciso de ajuda. Eu possuo a floresta que foi gravemente atingida pela recente tempestade. Muitas de nossas árvores caíram. Negociei com algumas serrarias para vender esses troncos rapidamente. Não sei como transportar tantos troncos. Temos pessoas, mas sem transporte. Ajude-me e dividiremos o lucro.
+
+Atenciosamente,
+
+Martin Blackwood
+
+
+\c484539\bRequirement:\b\c
+\iDEAFDEAF
+Entregar %1 troncos de %2 dentro de %3 anos para qualquer serraria
+(Término: %5/%4/%6) 
+Progresso: %0 / %1
+
+\c484539\bReward:\c\b
+\iDEAFDEAF
+%7  %8"</string>
+    <string name="12A90001">"\bDesmatamento\b
+
+Vendi todos os meus troncos e você os entregou às serrarias! Teria sido uma pena se tivessem se perdido. Assim, também ganhamos uma boa quantia com isso. Você trabalhou duro, aqui está sua recompensa.
+
+\c484539\bRequirement satisfied:\b\c
+Entregar %0 troncos de %1 dentro de %2 anos para qualquer serraria
+
+\c484539\bCollect your reward:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A90002">"\bDesmatamento\b
+
+Suas falsas promessas me levaram à ruína. Minha floresta está cheia de madeira podre! Perdi muito dinheiro, espero que esteja feliz consigo mesmo.
+
+\c484539\bRequirement failed:\b\c
+\iDEAFDEAF
+Entregar %0 troncos de %1 dentro de %2 anos para qualquer serraria"</string>
+    <string name="12A90010">"Desmatamento"</string>
+    <string name="12A90020">"Progresso: %0 / %1
+Término:  %3/%2/%4"</string>
+    <string name="12A90021">"Coletar sua recompensa"</string>
+    <string name="12A90022">"Você falhou!"</string>
+    <string name="12AB0000">"\bEra do Vapor Inicial (I.)\b
+
+Dizem que nossos engenheiros estão próximos de novos desenvolvimentos da máquina a vapor. Isso está sendo impulsionado pelas pesquisas mais recentes e pela abertura planejada da primeira fundição em nossa região.
+
+Como resultado, eles em breve poderão construir locomotivas a vapor mais rápidas e poderosas. Tudo que precisam são os recursos para completar os muitos anos de pesquisa.
+
+\c484539\bRequirement:\b\c
+\iDEAFDEAF
+Investir %0 \i98A68565  %1 \i729B3189
+
+\c484539\bTime to next age:\b\c 
+\iDEAFDEAF
+%3/%2/%4 - %6/%5/%7
+
+\c484539\bReward:\c\b
+\iDEAFDEAF
++ Continuar para a próxima era
+
+\c484539\bOptional reward:\c\b
+\c484539(Concedido se você investir em nova tecnologia)\c
+\iDEAFDEAF
++ 20 \iA1711D23
++ Produção da fundição melhorada
+
+\c484539\bInvestment:\b\c
+\iDEAFDEAF"</string>
+    <string name="12AB1000">"\bEra do Vapor Inicial (I.)\b
+
+Dizem que nossos engenheiros estão próximos de novos desenvolvimentos da máquina a vapor. Isso está sendo impulsionado pelas pesquisas mais recentes e pela abertura planejada da primeira fundição em nossa região.
+
+Como resultado, eles em breve poderão construir locomotivas a vapor mais rápidas e poderosas. Tudo que precisam são os recursos para completar os muitos anos de pesquisa.
+
+\c484539\bRequirement:\b\c
+\iDEAFDEAF
+Investir %0 \i98A68565  %1 \i729B3189
+
+\c484539\bReward:\c\b
+\iDEAFDEAF
++ Entrar na Era do Vapor
+
+\c484539\bInvest:\b\c
+\iDEAFDEAF"</string>
+    <string name="12AB2000">"\bEra do Vapor Inicial (I.)\b
+
+Dizem que nossos engenheiros estão próximos de novos desenvolvimentos da máquina a vapor. Isso está sendo impulsionado pelas pesquisas mais recentes e pela abertura planejada da primeira fundição em nossa região.
+
+Como resultado, eles em breve poderão construir locomotivas a vapor mais rápidas e poderosas. Tudo que precisam são os recursos para completar os muitos anos de pesquisa.
+
+\c484539\bTime to next age:\b\c 
+\iDEAFDEAF
+%1/%0/%2 - %4/%3/%5"</string>
+    <string name="12BB38F8">"Carga Completa"</string>
+    <string name="13489867">"Estrada
+Construir uma estrada"</string>
+    <string name="139E3965">"Novo jogo"</string>
+    <string name="139E3966">"Iniciar novo jogo
+com esses parâmetros."</string>
+    <string name="13ACD1C0">"Velocidade de carregamento"</string>
+    <string name="13CA2201">"Armazenamento de carvão"</string>
+    <string name="14358817">"Poço de petróleo"</string>
+    <string name="1441028B">"Abre uma janela onde extensões e mods podem ser adicionados / removidos."</string>
+    <string name="147A0A3D">"Relatórios de bugs"</string>
+    <string name="147DDC23">"Salvar jogo"</string>
+    <string name="15DCF120">"Oficina"</string>
+    <string name="16632DC1">"\bPrimeira linha\b
+
+Uau, parabéns! Você conseguiu! 
+
+Agora, vamos adicionar um depósito para que possamos comprar um trem!
+
+\c484539\bRequirement:\b\c
+\iDEAFDEAF
+\hAbra\h as ferramentas de \hFerrovias\h. É o ícone \i02D833B5 \hdestacado\h na barra de ferramentas.   
+
+\c484539\bReward:\c\b
+\iDEAFDEAF
+Progresso: 3/8
++ 40 \i3C98A8F0"</string>
+    <string name="17427C65">"Refinaria"</string>
+    <string name="17599A67">"Infraestrutura"</string>
+    <string name="175D5E9D">"Reverter"</string>
+    <string name="175EA2D0">"Edifícios"</string>
+    <string name="177114DC">"Gráficos"</string>
+    <string name="178EEEBC">"\bPrimeira linha\b
+
+Agora precisamos conectar %0 com trilhos entre as estações.
+
+\c484539\bRequirement:\b\c
+\iDEAFDEAF
+\hConecte o depósito\h com o \htrilho\h.   
+
+\c484539\bReward:\c\b
+\iDEAFDEAF
+Progresso: 4/8
++ 40 \i3C98A8F0"</string>
+    <string name="17CBC1A1">"Transportado"</string>
+    <string name="17CBC1A2">"Produzido"</string>
+    <string name="17CBC1A3">"Carregado"</string>
+    <string name="17CBC1A4">"Descarregado"</string>
+    <string name="18770CAA">"Ações gratuitas: "</string>
+    <string name="18842119">"Estação de carga"</string>
+    <string name="188FC420">"Desligado"</string>
+    <string name="188FC421">"Baixo"</string>
+    <string name="188FC422">"Médio"</string>
+    <string name="188FC423">"Alto"</string>
+    <string name="188FC424">"Ligado"</string>
+    <string name="192DEEDD">"Colinas"</string>
+    <string name="19898031">"Balanço"</string>
+    <string name="199EFFBB">"Lista de jogos salvos"</string>
+    <string name="19C8F99D">"A estação é grande demais"</string>
+    <string name="1A23A4EA">"Fundição"</string>
+    <string name="1A7413F4">"Remover"</string>
+    <string name="1AA1B958">"Máquinas modernas que melhoram
+a produção da serraria. No entanto, a serraria
+também precisará de um suprimento de carvão."</string>
+    <string name="1AA1B959">"Galpões de armazenamento cobertos permitem
+que a madeira seque, melhorando a qualidade
+dos produtos de madeira da serraria."</string>
+    <string name="1BD745BE">"Carregar jogo"</string>
+    <string name="1E894149">"Usina"</string>
+    <string name="1E96FA6B">"Conectar ao servidor"</string>
+    <string name="1EC79449">"Controles"</string>
+    <string name="1F083211">"Outro objeto está no caminho"</string>
+    <string name="1FFC8875">"Idioma"</string>
+    <string name="1FFCB201">"Missões e subsídios"</string>
+    <string name="1FFCB202">"Recusar"</string>
+    <string name="1FFCB203">"Adiar"</string>
+    <string name="2022DD1C">"\bPrimeira linha\b
+
+Mashinky é sobre ferrovias. A linha ferroviária mais simples é entre duas estações, conectadas com um depósito.
+Ferrovia: \i02D833B5 Estação: \i18EEB9CD Depósito: \iEAEB89AA
+
+Vamos começar construindo uma linha e transportando passageiros entre
+ 
+%0 e %1
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Primeiro, \habra\h as \hFerramentas Ferroviárias\h.
+É o \i02D833B5 \hícone\h destacado na barra de ferramentas.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 0/8
++ 40 \i3C98A8F0
+"</string>
+    <string name="211B6075">"Montanhas"</string>
+    <string name="22BC2101">"Depósitos"</string>
+    <string name="232BC3AA">"Mapa"</string>
+    <string name="23A00010">"Era a Vapor"</string>
+    <string name="23A00020">"Pesquisa: %0 %
+Ano: %1/%2/%3"</string>
+    <string name="23A00021">"Pesquisa: %0 %"</string>
+    <string name="23A00022">"Ano: %0/%1/%2 - %3/%4/%5"</string>
+    <string name="23A00023">"Fim do
+Acesso Antecipado"</string>
+    <string name="23A01000">"\bFerro\b
+
+SIM! Consegui um contrato para transportar lingotes de ferro. A metalurgia está em alta, então há a possibilidade de negociar um bom acordo.
+
+Infelizmente, não haverá dinheiro extra – o mercado é competitivo demais.
+
+Peter Eteborrow
+Consultor de Subsídios
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 unidades de ferro em qualquer fábrica de ferramentas
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2  %3"</string>
+    <string name="23A01001">"\bFerro\b
+
+Bem, achei que você conseguiria mais rápido. Talvez seus colegas superestimem você.
+
+De qualquer forma, sou um homem de palavra. Aqui está a minha parte do acordo.
+
+Henry Coldman
+Proprietário
+
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Entregue %0 unidades de ferro em qualquer fábrica de ferramentas
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A01010">"Ferro"</string>
+    <string name="23A01020">"Progresso: %0 / %1"</string>
+    <string name="23A01021">"Colete sua recompensa"</string>
+    <string name="23A01100">"\bNova locomotiva\b
+
+Chefe,
+
+Por que ainda estamos comprando essas locomotivas velhas e frágeis? Já existem motores muito melhores e mais rápidos. Precisaríamos de algum investimento, mas tenho certeza de que o Sr. Eteborrow poderia negociar uma contribuição. Um subsídio do governo, talvez?
+
+Eric Perkins
+Engenheiro técnico
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Possuir locomotiva: GS-2
+\iF760FC68
+
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%0  %1"</string>
+    <string name="23A01101">"\bNova locomotiva\b
+
+Sobre os novos motores, eles são incríveis! Acabei de ver um e é uma fera. 200 toneladas de aço americano movido por 1200 cavalos. Agora poderemos adicionar quantos vagões quisermos aos nossos trens.
+
+E me disseram que nem foi tão caro assim!
+
+Eric Perkins
+Engenheiro técnico
+
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Possuir locomotiva: GS-2
+\iF760FC68
+
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A01102">"\bNova locomotiva\b
+
+texto de missão opcional
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Possuir locomotiva: GS-2
+\iF760FC68
+
+
+\c484539\bColete sua recompensa\c\b
+\iDEAFDEAF"</string>
+    <string name="23A01110">"Nova locomotiva"</string>
+    <string name="23A01120">"Comprar nova locomotiva"</string>
+    <string name="23A01121">"Colete sua recompensa"</string>
+    <string name="23A11000">"\bIgreja arruinada\b
+
+Saudações, meu filho,
+
+Nossa modesta paróquia não tem um lugar para rezar e se abrigar. Da comunidade, conseguimos uma igreja muito antiga e em ruínas que gostaríamos de restaurar. Nossos fiéis ajudarão, mas precisamos de materiais de construção. Por isso venho pedir sua ajuda. Fizemos uma coleta entre os paroquianos. Não é muito, mas talvez seja o suficiente.
+
+Hans Winkelmann
+Pároco
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue material para %0 
+%1 /%2 \iEDF8C41C
+%3 / %4 \i3D29FC8E
+ 
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%5  %6"</string>
+    <string name="23A11001">"\bIgreja arruinada\b
+
+Que o todo-poderoso o recompense por suas boas ações. Os reparos na igreja já começaram e este lugar sagrado será restaurado graças à sua ajuda. Certamente atrairá muitos peregrinos para nossa região.
+
+Hans Winkelmann
+Pároco
+
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Entregue material para %0 
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A11020">"Madeira: %0 / %1
+Ferro: %2 / %3"</string>
+    <string name="23A11021">"Colete sua recompensa"</string>
+    <string name="23A11030">"%0
+ +%1"</string>
+    <string name="23A11110">"Igreja arruinada"</string>
+    <string name="23A13000">"\bEscolha difícil\b
+
+A reputação da empresa cresceu a ponto de termos múltiplos pedidos de serviço na mesa. Infelizmente, não podemos satisfazer a todos. Entre todas essas oportunidades de negócio, escolhi as duas mais interessantes.
+
+São elas:
+Um contrato do governo para transportar pessoas
+Transporte de lingotes de ferro para um poderoso industrial.
+
+Abner Doublebuy
+Conselheiro
+
+
+\c484539\bSelecione uma opção\b\c
+\iDEAFDEAF"</string>
+    <string name="23A13001">"\bEscolha difícil\b
+
+Boa escolha. É um simples contrato governamental que vai desenvolver nossa infraestrutura, nada complicado.
+
+... Exceto pelo pequeno detalhe de ser o maior pedido da história da nossa empresa. Isso será um desafio, um verdadeiro teste de suas habilidades.
+
+Abner Doublebuy
+Conselheiro
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Transporte %1 \i1BE1510B  
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2 \i98A68565  %3 \i729B3189"</string>
+    <string name="23A13002">"\bEscolha difícil\b
+
+Apesar da desconfiança inicial do dono da fundição local, conseguimos negociar um contrato importante com ele. O transporte de lingotes de ferro de suas fundições ainda é nosso maior projeto. Talvez precisemos de trens adicionais ou extensões em nossas estações, mas o investimento inicial valerá a pena.
+
+Abner Doublebuy
+Conselheiro
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 \iA1711D23   
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2 \i3C98A8F0  %3 \i729B3189"</string>
+    <string name="23A13003">"\bEscolha difícil\b
+
+Eu sei que disse que temos muitos pedidos, mas você tem certeza de recusar um tão grande? Fico pensando se podemos nos dar a esse luxo. Podemos enfrentar tempos difíceis. Como a empresa permanecerá lucrativa?
+
+Abner Doublebuy
+Conselheiro
+
+\c484539\bPedido recusado\c\b
+\iDEAFDEAF"</string>
+    <string name="23A13004">"\bEscolha difícil\b
+
+Uau. Transportar tantas pessoas em tão pouco tempo é quase inacreditável. Você mostrou ser um excelente gestor.
+
+Abner Doublebuy
+Conselheiro
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %0 \i1BE1510B  
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A13005">"\bEscolha difícil\b
+
+Nosso trabalho duro valeu a pena! Depois da experiência com um contrato tão grande, podemos começar a investir em novas tecnologias. Agora temos muitos recursos.
+
+Abner Doublebuy
+Conselheiro
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %0 \iA1711D23 
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A13010">"Escolha difícil"</string>
+    <string name="23A13020">"Selecione uma opção"</string>
+    <string name="23A13021">"Progresso: %0 / %1 \i2BE1510B"</string>
+    <string name="23A13022">"Progresso: %0 / %1 \i4D29FC8E"</string>
+    <string name="23A13023">"Pedido recusado"</string>
+    <string name="23A13024">"Colete sua recompensa"</string>
+    <string name="23A13030">"\i1BE1510B Transporte de passageiros"</string>
+    <string name="23A13031">"\iA1711D23 Entrega de lingotes de ferro"</string>
+    <string name="23A13032">"\i33CB00DA Não estou interessado"</string>
+    <string name="23A20000">"\bProcessamento de toras\b
+
+Tenho um grande problema aqui. Na verdade, nós dois temos um problema. Nossa empresa investiu fundos consideráveis em tecnologia madeireira. Sua empresa mal está entregando metade do que nossos serrarias conseguem processar.
+
+Exigimos que você aumente a entrega de toras em pelo menos metade da capacidade de nossos moinhos.
+
+Jack Tamiel
+Representante de Vendas
+
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2  %3
+
+\c484539\bSelecione uma opção:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A20001">"\bProcessamento de toras\b
+
+Não é a quantidade que esperávamos originalmente, mas consigo aceitar. 
+
+Jack Tamiel
+Representante de Vendas
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 toras em qualquer serraria em 1 ano
+(Você pode repetir esta tarefa até atingir este requisito)
+
+Progresso: %0 / %1
+\iDEAFDEAF
+\c484539\bRecompensa:\c\b
+%2  %3"</string>
+    <string name="23A20002">"\bProcessamento de toras\b
+
+Gostamos de trabalhar com novos empresários, mas se você não atender nossas exigências, este será nosso último negócio. 
+
+E acredite — nós somos os reis da madeira por aqui. Você não quer ficar na nossa lista negra.
+
+Jack Tamiel
+Representante de Vendas
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 toras em qualquer serraria em 1 ano
+(Você pode repetir esta tarefa até atingir este requisito)
+
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2  %3"</string>
+    <string name="23A20003">"\bProcessamento de toras\b
+
+Você acha que isso é problema meu? Suas ações terão consequências!
+
+Este foi nosso último negócio. Outras empresas ficarão sabendo disso!
+
+Jack Tamiel
+Representante de Vendas
+
+
+\c484539\bPedido recusado:\b\c"</string>
+    <string name="23A20004">"\bProcessamento de toras\b
+
+Nunca duvidei de você! É um prazer trabalhar com alguém como você!
+
+Jack Tamiel
+Representante de Vendas
+
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Entregue %0 toras em até 1 ano em qualquer serraria.
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A20010">"Processamento de toras"</string>
+    <string name="23A20020">"Selecione uma opção"</string>
+    <string name="23A20021">"Progresso: %0 / %1 
+(em 1 ano)"</string>
+    <string name="23A20022">"Pedido recusado"</string>
+    <string name="23A20023">"Colete sua recompensa"</string>
+    <string name="23A20030">"\i004026ED Metade da capacidade
+(200 / ano)"</string>
+    <string name="23A20031">"\i004026ED Capacidade total
+(400 / ano)"</string>
+    <string name="23A20032">"\i33CB00DA Esse é o seu problema"</string>
+    <string name="23A20033">"Ok..."</string>
+    <string name="23A30000">"\bOportunidade\b
+
+Os depósitos de minério de ferro recentemente descobertos são muito animadores. As fundições têm apoio do governo para processar mais minério de ferro, mas ele não se transporta sozinho.
+
+Este é o momento perfeito para nossa empresa entrar nesse mercado. Consegui negociar apoio financeiro com as autoridades locais, mas como parte do contrato, eles querem que transportemos carvão também.
+ 
+Peter Eteborrow
+Consultor de Subsídios
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 minério de ferro e %3 carvão em qualquer fundição
+Progresso: %0 / %1 \i7981426F
+Progresso: %2 / %3 \i9DE905C6  
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%4  %5"</string>
+    <string name="23A30001">"\bOportunidade\b
+
+Aproveitar esta oportunidade foi uma ótima decisão que valeu a pena! Mas, antes de você coletar sua recompensa, tenho uma ideia...
+    
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Entregue %1 minério de ferro e %3 carvão em qualquer fundição
+Progresso: %0 / %1 \i8DE905C6
+progresso: %2 / %3 \i6981426F
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A30002">"\bOportunidade\b
+
+... Seria lucrativo se envolver no fornecimento de lingotes de ferro. Estou em contato com um dono de fundição. Vamos fazer uma oferta e ver, acho que esta é mais uma boa oportunidade de ganhar dinheiro.
+    
+    
+\c484539\bSelecione uma opção:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A30010">"Oportunidade"</string>
+    <string name="23A30020">"%0 / %1 \i7981426F
+ %2 / %3 \i9DE905C6"</string>
+    <string name="23A30021">"Colete sua recompensa"</string>
+    <string name="23A30022">"Selecione uma opção"</string>
+    <string name="23A30030">"\iA1711D23 Aceitar"</string>
+    <string name="23A30031">"\iA1711D23 Recusar"</string>
+    <string name="23A40000">"\bExtensão do depósito\b
+
+Agora que você tem dinheiro suficiente, pode construir a primeira extensão para seu depósito.
+
+Clique no depósito e depois clique na aba de extensões."</string>
+    <string name="23A40010">"Extensão do depósito"</string>
+    <string name="23A40020">"Construa uma extensão
+para o depósito."</string>
+    <string name="23A50000">"\bApenas política\b
+
+Olá,
+
+Gostaríamos de fechar um acordo com você para construir uma ferrovia até nossa cidade. Negociamos apoio financeiro das cidades vizinhas, mas você deve começar com algo mais politicamente importante. Nós.
+
+O contrato incluiria a construção de plataformas, trilhos e, depois, a operação dos serviços. Queremos dar às pessoas transporte para o trabalho e para a cultura. Certifique-se de que seus trens mostrem que o governo se importa com elas!
+
+Michelle Campbell
+Vice-Prefeita
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Conecte %0 com %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2  %3"</string>
+    <string name="23A50001">"\bApenas política\b
+
+Fui informada de que a linha está concluída e as estações estão prontas. Espero o primeiro trem com passageiros de nossa cidade em breve.
+  
+Michelle Campbell
+Vice-Prefeita
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Carregue %1 passageiros de %0
+Progresso: %2 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%3  %4"</string>
+    <string name="23A50002">"\bApenas política\b
+\iDEAFDEAF
+Muito bem, tenho que agradecê-lo. Você proporcionou prosperidade futura para nossa cidade e, o mais importante, estabilidade política. Não precisamos mais nos preocupar com as próximas eleições.
+  
+Michelle Campbell
+Vice-Prefeita
+
+
+\c484539\bRequisito satisfeito:\b\c
+\iDEAFDEAF
+Estabeleça transporte de passageiros da cidade %0
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A50010">"Apenas política"</string>
+    <string name="23A50020">"Conecte duas cidades
+com trilhos"</string>
+    <string name="23A50021">"Progresso: %0 / %1"</string>
+    <string name="23A50022">"Colete sua recompensa"</string>
+    <string name="23A70000">"\bCorreios\b
+
+O transporte de correspondência agora é responsabilidade do Ministério das Ferrovias. Queremos tirar os caminhões de correio das estradas e transportar cartas por trem.
+
+Você construiu uma boa rede ferroviária, então estamos contratando você para organizar o transporte de correio. Considere isso um serviço ao seu país.
+
+Charles Winbald
+Ministério das Ferrovias
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %1 unidades de correio
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%2  %3"</string>
+    <string name="23A70001">"\bCorreios\b
+
+É difícil errar ao transportar correspondência. Espero que você não espere uma ovação ou grande recompensa. Você deveria apenas ficar feliz que não estamos revogando sua licença de transporte.
+
+Charles Winbald
+Ministério das Ferrovias
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregue %0 unidades de correio
+
+\c484539\bColete sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A70010">"Entregando Correspondência"</string>
+    <string name="23A70020">"Progresso: %0 / %1"</string>
+    <string name="23A70021">"Receba sua recompensa"</string>
+    <string name="23A80000">"\bBoas relações\b
+
+Ano passado, você nos ajudou em uma situação difícil – não esquecemos disso.
+
+Queremos te oferecer um contrato para a entrega de madeira para nossa serralheria. Pensamos em outro fornecedor, mas por causa da nossa boa relação, escolhemos você.
+
+Jack Tamiel
+Representante de Vendas
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Entregar %1 unidades de madeira em %2 
+Progresso: %0 / %1
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+%3  %4"</string>
+    <string name="23A80001">"\bBoas relações\b
+
+Bom trabalho. É ótimo saber que podemos contar com você. Tenho certeza de que não será a última vez que trabalharemos juntos.
+
+Entrarei em contato quando tiver outra oportunidade de negócio.
+
+Jack Tamiel
+Representante de Vendas
+
+
+\c484539\bRequisito cumprido:\b\c
+\iDEAFDEAF
+Entregar %0 unidades de madeira em %1 
+
+\c484539\bReceba sua recompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="23A80010">"Boas relações"</string>
+    <string name="23A80020">"Progresso: %0 / %1"</string>
+    <string name="23A80021">"Receba sua recompensa"</string>
+    <string name="23AB0000">"\bEra do Vapor (II.)\b
+
+Os jornais escrevem cada vez mais sobre a revolução do motor de combustão interna. Dizem que não querem mais poeira e sujeira do carvão, mas sim a energia limpa do amanhã!
+
+O país em breve investirá na extração de petróleo, então devemos investir em pesquisa e contratar nossos engenheiros para produzir um protótipo de locomotiva a diesel.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Investir %0 \i98A68565  %1 \i729B3189  %2 \iA1711D23
+
+\c484539\bTempo até a próxima era:\b\c 
+\iDEAFDEAF
+%4/%3/%5 - %7/%6/%8
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
++ Entrar na Era do Diesel Inicial
+
+\c484539\bRecompensa opcional:\c\b
+\c484539(Apenas se você investir em novas tecnologias!)\c
+\iDEAFDEAF
++ 1x \i49FC8B9C
+
+\c484539\bInvestimento:\b\c
+\iDEAFDEAF"</string>
+    <string name="23AB1000">"\bEra do Vapor (II.)\b
+
+Os jornais escrevem cada vez mais sobre a revolução do motor de combustão interna. Dizem que não querem mais poeira e sujeira do carvão, mas sim a energia limpa do amanhã!
+
+O país em breve investirá na extração de petróleo, então devemos investir em pesquisa e contratar nossos engenheiros para produzir um protótipo de locomotiva a diesel.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Investir %0 \i98A68565  %1 \i729B3189  %2 \iA1711D23
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
++ Entrar na Era do Diesel Inicial
+
+\c484539\bInvestir:\b\c
+\iDEAFDEAF"</string>
+    <string name="23AB2000">"\bEra do Vapor (II.)\b
+
+Os jornais escrevem cada vez mais sobre a revolução do motor de combustão interna. Dizem que não querem mais poeira e sujeira do carvão, mas sim a energia limpa do amanhã!
+
+O país em breve investirá na extração de petróleo, então devemos investir em pesquisa e contratar nossos engenheiros para produzir um protótipo de locomotiva a diesel.
+
+\c484539\bTempo até a próxima era:\b\c 
+\iDEAFDEAF
+%1/%0/%2 - %4/%3/%5"</string>
+    <string name="23AB3000">"\bFim da versão de Acesso Antecipado\b
+
+Isso é tudo por agora!
+
+Você chegou ao fim da versão de acesso antecipado de Mashinky! Você pode continuar jogando, mas ainda não há mais missões ou eras para completar.
+ 
+\i8EB66346 \c484539A versão final do jogo incluirá:\c
+\iDEAFDEAF
+ 
+- 7 eras, da Era do Vapor ao Futuro
+- 16 tipos de carga diferentes e 21 indústrias
+- Mais de 25 locomotivas e 40 tipos diferentes de vagões 
+- Mais histórias, missões, desafios e eventos no jogo
+- Trens controlados pelo jogador
+- Multiplayer para até 8 jogadores
+- Suporte a Mods via Steam Workshop (para conjuntos de trens personalizados, novas indústrias, etc.)
+- E muito mais... Incluindo planos para outros tipos de transporte!
+
+\iDEAFDEAF
+Por favor, tenha em mente que esta é uma versão Alpha, ainda em forte desenvolvimento. Trabalhei neste jogo sozinho por 7 anos e agora, junto com a comunidade e pessoas talentosas ao meu redor, queremos entregar o melhor jogo de gerenciamento já feito. 
+
+Obrigado pelo seu apoio! 
+
+Jan Zeleny"</string>
+    <string name="24175C96">"Carregar"</string>
+    <string name="24175E00">"Janeiro"</string>
+    <string name="24175E01">"Fevereiro"</string>
+    <string name="24175E02">"Março"</string>
+    <string name="24175E03">"Abril"</string>
+    <string name="24175E04">"Maio"</string>
+    <string name="24175E05">"Junho"</string>
+    <string name="24175E06">"Julho"</string>
+    <string name="24175E07">"Agosto"</string>
+    <string name="24175E08">"Setembro"</string>
+    <string name="24175E09">"Outubro"</string>
+    <string name="24175E0A">"Novembro"</string>
+    <string name="24175E0B">"Dezembro"</string>
+    <string name="2441EC78">"Configuração do jogo, Idioma, Frequência de salvamento automático"</string>
+    <string name="2441EC79">"Jogo"</string>
+    <string name="27D754F9">"m"</string>
+    <string name="2995B79B">"Energia"</string>
+    <string name="2995B79C">"Energia total"</string>
+    <string name="2A211475">"Mina de ouro"</string>
+    <string name="2E8791BC">"Mina de minério de ferro"</string>
+    <string name="2E889750">"Pedreira de calcário"</string>
+    <string name="2FC144AA">"Maglev
+A ferrovia mais rápida usando 
+tecnologia de levitação magnética."</string>
+    <string name="3041DC70">"Configuração de Som e Música"</string>
+    <string name="3041DC71">"Som / Música"</string>
+    <string name="3100C0D0">"Descarrilado"</string>
+    <string name="314DD120">"Primeira linha"</string>
+    <string name="314DD121">"Conecte 2 cidades"</string>
+    <string name="314DF121">"\bEdição de terreno\b
+
+A primeira coisa que faremos é criar uma bela colina. Você precisará modificar bastante o terreno. Construções, ferrovias e infraestrutura precisam do terreno adequado para serem construídos.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hCertifique-se\h de que você mudou para o modo Construção \hpressionando [barra de espaço]\h
+ou usando o \i875DFA12 \hícone\h na barra de ferramentas. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 0/4
++ 40 \i3C98A8F0"</string>
+    <string name="314DF122">"\bPrimeira linha\b
+
+Mashinky é sobre ferrovias. A linha mais simples é entre duas estações, conectadas a um depósito.
+Ferrovia: \i02D833B5 Estação: \i18EEB9CD Depósito: \iEAEB89AA
+
+Vamos começar construindo uma linha e transportando passageiros entre
+ 
+%0 e %1
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hCertifique-se\h de que você mudou para o modo Construção \hpressionando [barra de espaço]\h
+ou usando o \hícone\h \i875DFA12 na barra de ferramentas. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 0/8
++ 40 \i3C98A8F0
+"</string>
+    <string name="31A76A23">"Quantidade de folhagem"</string>
+    <string name="32135BFB">"Melhor Desempenho"</string>
+    <string name="32147896">"Detalhes do veículo"</string>
+    <string name="321BBB0C">"Excluir jogo salvo"</string>
+    <string name="32DDF0C0">"Inverter eixo do mouse"</string>
+    <string name="32DDF0C1">"Y"</string>
+    <string name="32DDF0C2">"Inverte o movimento vertical do mouse"</string>
+    <string name="342AC976">"Comprar novo"</string>
+    <string name="3441EC70">"Voltar ao menu anterior"</string>
+    <string name="3441EC7D">"Sair do jogo"</string>
+    <string name="3441EC7E">"Sair para a área de trabalho"</string>
+    <string name="3441EC7F">"Sair para o menu principal"</string>
+    <string name="3453DD1C">"\bEdição de terreno\b
+
+Para editar o terreno, precisamos abrir as ferramentas de terreno na barra de ferramentas. 
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Selecione o \i516EE71F \hícone\h na barra de ferramentas. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 1/4
++ 40 \i3C98A8F0"</string>
+    <string name="347B8490">"Viaduto de pedra"</string>
+    <string name="3481ECC0">"Gráficos, Resolução, Efeitos."</string>
+    <string name="3481ECC1">"Gráficos"</string>
+    <string name="34A222F3">"Textos"</string>
+    <string name="34A40010">"Competição"</string>
+    <string name="34A40020">"Selecione uma opção"</string>
+    <string name="34A40032">"Certo"</string>
+    <string name="34A50010">"Uma ajudinha"</string>
+    <string name="34A60020">"Progresso:
+%1min.:%2seg./%0min"</string>
+    <string name="34A60030">"Ok, eu vou!"</string>
+    <string name="34A70022">"Visite %0 cidades "</string>
+    <string name="34A70024">"Rejeitado"</string>
+    <string name="34AA0000">"Progresso: %0 / %1"</string>
+    <string name="34F247D9">"Estatísticas"</string>
+    <string name="358839DB">"Cores"</string>
+    <string name="36A12BEA">"Tipo de terreno"</string>
+    <string name="36A12BEB">"Tipo de terreno americano"</string>
+    <string name="37677411">"perto"</string>
+    <string name="37F20381">"Salvar / Carregar jogo"</string>
+    <string name="3965139E">"Gerar novo mundo."</string>
+    <string name="3A6C8C43">"Árvores transparentes"</string>
+    <string name="3B6EC5BA">"Câmera"</string>
+    <string name="3D2B4A76">"Indo para"</string>
+    <string name="3D2B4A77">"Próxima parada "</string>
+    <string name="42223606">"Mudar cor"</string>
+    <string name="4230CCF0">"0,5x"</string>
+    <string name="4230CCF1">"1x"</string>
+    <string name="4230CCF2">"2x"</string>
+    <string name="4230CCFC">"Custo de construção"</string>
+    <string name="4231CCD0">"Limite de altura atingido"</string>
+    <string name="425319AA">"Modo Construção / Realista"</string>
+    <string name="432D24CA">"Ferrovia
+Construir infraestrutura ferroviária."</string>
+    <string name="432D24CB">"Trilho de Monotrilho
+Construir infraestrutura ferroviária."</string>
+    <string name="432D24CC">"Plantar / Crescer Carvalho"</string>
+    <string name="432D24CD">"Plantar / Crescer Bordo"</string>
+    <string name="432D24CE">"Iniciar servidor"</string>
+    <string name="4410023C">"Área de cobertura"</string>
+    <string name="4410023D">"Tamanho máximo"</string>
+    <string name="4451DFFC">"\bPrimeira linha\b
+
+Pronto! Você construiu sua primeira linha férrea!
+
+Na janela do trem:
+\i116D2249 - \i16FA7124 iniciará e parará seu trem  
+\i89865EAA permite gerenciar manualmente as ordens do trem  
+\i8F2C3C1C permite viajar a bordo do trem  
+\i8C5E5AAF fixa a câmera principal no trem
+
+Não se esqueça de dar uma olhada na sua ferrovia no modo de visualização realista pressionando \h[barra de espaço]\h ou usando o \i875DFA12 \hícone\h na barra de ferramentas.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+"</string>
+    <string name="44DCC001">"Não é possível construir debaixo d’água"</string>
+    <string name="45678912">"Detalhes da grama"</string>
+    <string name="46319B14">"Restaurante
+Os passageiros apreciarão a conveniência de poder comer no restaurante da estação. Colocar um aumenta em 20% a receita dos passageiros que desembarcam nesta estação."</string>
+    <string name="46371FA4">"Armazém"</string>
+    <string name="47710188">"\bEdição de terreno\b
+
+Escolha um local e eleve o terreno.
+ 
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Eleve o terreno usando o \h[botão esquerdo do mouse]\h. Você também pode \hsegurar o botão esquerdo do mouse\h e \harrastar\h para selecionar uma área maior. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 3/4
++ 40 \i3C98A8F0"</string>
+    <string name="49630111">"\bEdição de terreno\b
+
+Existem várias ferramentas disponíveis. Todas são usadas clicando com o \h[botão esquerdo do mouse]\h e \harrastando\h.
+ 
+\i516EE71F \hEscavadeira\h é usada para limpar um bloco.
+\i9862ABCC \i1A49118F \hElevar\h ou \hAbaixar\h altera a altura do terreno.
+\iC5A0E0B8 \hNivelar\h ajusta o terreno. Clique em um ponto inicial e arraste sobre uma área – essa área será alterada para corresponder à altura do ponto inicial.
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Selecione a \hferramenta de elevação\h \i9862ABCC. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 2/4
++ 40 \i3C98A8F0"</string>
+    <string name="4B617396">"dia"</string>
+    <string name="4C259028">"Postes transparentes e linhas de energia"</string>
+    <string name="4CA49341">"Guindaste de carga"</string>
+    <string name="4D26326D">"Editor de Mundo"</string>
+    <string name="4D8BB050">"\bPrimeira linha\b
+
+Primeiro, vamos colocar uma estação. Cargas são carregadas, descarregadas e armazenadas nas estações. As indústrias pegam essa carga, processam em novos produtos e devolvem para as estações para transporte. Quais materiais as estações aceitam depende das indústrias ao redor delas. 
+
+Vamos começar transportando passageiros entre
+
+%0 e %1
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Clique na ferramenta \hEstação\h
+É o \hícone\h destacado \i18EEB9CD na barra de ferramentas.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 0/8
++ 40 \i3C98A8F0"</string>
+    <string name="4D911BBC">"Novo jogo"</string>
+    <string name="4D911BBD">"Avançado"</string>
+    <string name="4E125366">"Um prédio básico com
+abrigo para passageiros."</string>
+    <string name="4E993A09">"Viveiro de árvores"</string>
+    <string name="5145363F">"bn"</string>
+    <string name="51B3F147">"Armazenamento"</string>
+    <string name="51DF84FC">"\bControle de câmera\b
+
+Muito bem! Em Mashinky, você pode coletar vários \htokens\h como 
+\c6CE763Dinheiro\c\c,\cefe3af Madeira\c\c,\c9c9c9c Carvão\c\c,\cc6dee0 Ferro\c\c e mais.
+\i3C98A8F0  \i98A68565  \i729B3189  \iA1711D23 
+
+Cada vez que você avança para uma nova era, desbloqueia um novo token.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 5/5
+"</string>
+    <string name="5230CCF0">"0,5x"</string>
+    <string name="5230CCF1">"1x"</string>
+    <string name="5230CCF2">"2x"</string>
+    <string name="5230CCFC">"Custo de terraformação"</string>
+    <string name="5230CCFD">"Multiplicador para o custo de modificar o terreno. Um multiplicador maior torna mais caro elevar ou abaixar o terreno."</string>
+    <string name="5342505D">"th"</string>
+    <string name="5375B111">"Jogar"</string>
+    <string name="53B53703">"Um túnel está no caminho"</string>
+    <string name="5401295A">"K"</string>
+    <string name="540BD987">"Parar e inverter 
+Adicione este comando após uma estação ou ponto de passagem para forçar o trem a inverter a direção."</string>
+    <string name="550047F8">"Novo jogo iniciado com sucesso"</string>
+    <string name="551DF011">"Mapa"</string>
+    <string name="551DF012">"128x128"</string>
+    <string name="551DF013">"256x256"</string>
+    <string name="551DF014">"512x512"</string>
+    <string name="5579CCFC">"Missões aleatórias"</string>
+    <string name="5579CCFD">"Gera missões aleatórias em vez do modo história do jogo (as missões de progressão de era não são afetadas)"</string>
+    <string name="561200B0">"Câmera"</string>
+    <string name="561200B2">"Controle de câmera
+básico"</string>
+    <string name="561200BE">"\bControle de câmera\b
+
+Primeiro precisamos saber como nos mover. Vamos começar afastando o zoom.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Aproxime o zoom rolando o \h[scroll do mouse para baixo]\h.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 1/5
++ 30 \i3C98A8F0"</string>
+    <string name="567DFF00">"Florestas"</string>
+    <string name="56A797AC">"Fábrica de supercondutores"</string>
+    <string name="58E523F8">"Estação
+Construa uma estação para carregar / descarregar trens"</string>
+    <string name="59211B60">"L"</string>
+    <string name="593A1197">"Uma passarela facilita o acesso dos passageiros aos trens. O tempo de embarque e desembarque é reduzido."</string>
+    <string name="5B5609E6">"Nome"</string>
+    <string name="5B9167E5">"Área desmatada"</string>
+    <string name="5C8B6F49">"Ponte
+Construa uma ponte ferroviária"</string>
+    <string name="5D50921A">"Volume"</string>
+    <string name="6006AACC">"\bMissões\b
+
+No lado esquerdo, você pode ver uma lista de missões. Cada tipo de missão é diferente:
+
+\cFF8E78Missões de era \c\c – completar essas missões avança o jogo para a próxima era.
+\cFFD070Missões de evento \c\c – grandes missões que fazem parte da história. Elas podem variar dependendo de suas escolhas.
+\c94FF6EMissões de tutorial \c\c – explicam novas funções e às vezes revelam alguns segredos de Mashinky.
+\c7EAFFFMissões sandbox \c\c – tarefas geradas individualmente no mapa.
+   
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Clique no botão +10\i3C98A8F0 para coletar sua recompensa!
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF"</string>
+    <string name="60864778">"Opções hardcore"</string>
+    <string name="6097CA4F">"Adicionar"</string>
+    <string name="60CB8797">"Edifícios transparentes"</string>
+    <string name="617396B8">"Quantidade de água"</string>
+    <string name="61C75B30">"Sobrescrever"</string>
+    <string name="623AC2D0">"Rochas"</string>
+    <string name="6250F142">"Serraria a vapor"</string>
+    <string name="6250F143">"Armazenamento de secagem"</string>
+    <string name="6274797B">"Ignorar próximo sinal"</string>
+    <string name="62B4094A">"Pode ser aplicado apenas a um trecho de trilho"</string>
+    <string name="6332D2D0">"Mar"</string>
+    <string name="637FEAA7">"rd"</string>
+    <string name="63975B3B">"Isso desconectaria a estação"</string>
+    <string name="63AACBD0">"Outra ponte está muito próxima"</string>
+    <string name="6441EB70">"Distância de renderização de objetos, Detalhes"</string>
+    <string name="6441EB71">"Detalhes"</string>
+    <string name="647CB21A">"Trilha sonora"</string>
+    <string name="649DB091">"Inglês"</string>
+    <string name="65887D0E">"Adicionar à lista de ordens
+- Clique em uma estação para adicioná-la às ordens do trem
+- Clique em qualquer trecho de trilho para definir um ponto de passagem
+- Clique em outro trem para copiar suas ordens"</string>
+    <string name="6600D088">"Esta extensão simplesmente
+permite expandir
+a área da estação."</string>
+    <string name="6653DDEA">"Não é possível construir devido à grande diferença de elevação"</string>
+    <string name="6701D50A">"Juros do empréstimo"</string>
+    <string name="677D196F">"Outros"</string>
+    <string name="6867A393">"Depósito
+Construa um depósito para comprar novos trens"</string>
+    <string name="687980FF">"Sem tokens para operar o trem %0"</string>
+    <string name="68AA0C8D">"Forçar o trem a passar no próximo sinal de parada."</string>
+    <string name="693D662D">"Quantidade de colinas"</string>
+    <string name="6A123F11">"Novo arquivo"</string>
+    <string name="6A67A382">"Infraestrutura Vendida"</string>
+    <string name="6A67A394">"Túnel
+Construa um túnel subterrâneo"</string>
+    <string name="6A67A493">"Plantar / Cultivar Pinheiro"</string>
+    <string name="6B52AC06">"Locomotivas"</string>
+    <string name="6D9BA9F8">"Aguardando nesta estação"</string>
+    <string name="70064764">"Conexão com o servidor bem-sucedida"</string>
+    <string name="7199517F">"Desconectar do servidor"</string>
+    <string name="724F995B">"Uma ponte está no caminho"</string>
+    <string name="7379CCF0">"Pagamento ou Data"</string>
+    <string name="7379CCF1">"Pagamento"</string>
+    <string name="7379CCF2">"Data"</string>
+    <string name="7379CCFC">"Método de progressão
+             de era"</string>
+    <string name="7379CCFD">"Determina como o jogo avança para a próxima era – seja o jogador pagando tokens, atingindo uma data específica, ou ambos."</string>
+    <string name="73DCBDD0">"Grande extensão de depósito. Desbloqueia estágio bônus de vagões."</string>
+    <string name="74125896">"Detalhes de edifícios e árvores"</string>
+    <string name="7412DFC0">"Não é possível construir na rocha"</string>
+    <string name="7453595A">"Escavadeira
+Limpa a área selecionada"</string>
+    <string name="7453595B">"Elevar terreno"</string>
+    <string name="7453595C">"Achat ar terreno"</string>
+    <string name="7453595D">"Plantar vegetação"</string>
+    <string name="74535A5D">"Minimapa"</string>
+    <string name="7453695D">"Estatísticas"</string>
+    <string name="7454595D">"Plantar / Cultivar Árvore aleatória"</string>
+    <string name="747A4751">"Carregando"</string>
+    <string name="747A4752">"Embarcando"</string>
+    <string name="7485D559">"Servidor iniciado com sucesso"</string>
+    <string name="75F422A3">"Uma área desmatada onde toras cortadas são armazenadas."</string>
+    <string name="7600D088">"Construir uma caixa de sinalização
+aumenta o tamanho máximo
+da estação."</string>
+    <string name="7600D089">"Esta extensão acelera o carregamento e descarregamento, além de aumentar a capacidade de armazenamento de carvão."</string>
+    <string name="7600D08A">"Esta extensão acelera o carregamento e descarregamento, além de aumentar a capacidade de armazenamento de minério de ferro."</string>
+    <string name="761375CC">"Manter nova resolução?"</string>
+    <string name="765EA2EE">"Outro túnel está muito próximo"</string>
+    <string name="7729A42C">"Novo trem"</string>
+    <string name="77578EEE">"\bPrimeira linha\b
+
+Clicar em um vagão ou carro imediatamente o adiciona à composição do trem. Vamos fazer isso agora. Compre \h3 vagões Pullman\h.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hCompre\h três \hPullmans\h \iE572119C
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 6/8
++ 40 \i3C98A8F0
+"</string>
+    <string name="777DC012">"Comprar"</string>
+    <string name="7782F954">"Tipo de ponte"</string>
+    <string name="778D2ED2">"Detalhes do terreno"</string>
+    <string name="78041687">"Ferrovia eletrificada
+Limite de velocidade maior.
+Catenária aérea."</string>
+    <string name="782DFC0A">"Remover
+Remove itens individuais (sinais, trilhos...)"</string>
+    <string name="7878DCF0">"Salvar jogo
+com o nome dado"</string>
+    <string name="78840330">"Baixa densidade"</string>
+    <string name="78840331">"Média densidade"</string>
+    <string name="78840332">"Alta densidade"</string>
+    <string name="788DD10D">"\bControle da câmera\b
+
+Isso foi fácil. Agora tente olhar ao redor.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Segure \h[botão do meio do mouse]\h enquanto move o mouse para os lados, ou use \h[Ctrl]\h enquanto move o mouse.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 3/5
++ 30 \i3C98A8F0
+"</string>
+    <string name="78BBC234">"\bPrimeira linha\b
+
+Essas estações precisam ser conectadas por uma ferrovia.
+ 
+%0 e %1 
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hSelecione\h a ferramenta de \hconstrução de ferrovia\h. É o \hícone\h destacado \i02D833B5 na barra de ferramentas. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 2/8
++ 40 \i3C98A8F0"</string>
+    <string name="78BBC235">"\bPrimeira linha\b
+
+Agora precisamos conectar %0 com trilhos entre as estações.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hSelecione a ferramenta\h para \hconstruir ferrovias\h. É o \hícone\h destacado \i02D833B5 na barra de ferramentas. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 4/8
++ 40 \i3C98A8F0"</string>
+    <string name="79ABC123">"Galpão de manutenção"</string>
+    <string name="7A134323">"Fábrica de carros"</string>
+    <string name="7C35AB81">"Ponte suspensa de ferro"</string>
+    <string name="7D2CD6A2">"Forno de carvão"</string>
+    <string name="802DDF0E">"Tokens atuais e Empréstimo"</string>
+    <string name="80354DD2">"Infraestrutura comprada"</string>
+    <string name="80ED9014">"Estações"</string>
+    <string name="813DF00C">"Resolução"</string>
+    <string name="813EBC08">"nd"</string>
+    <string name="81647CA0">"\bPrimeira linha\b
+
+Abra a janela do depósito para comprar vagões 
+%0
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hClique\h no \hdepósito\h que você construiu.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 6/8
++ 40 \i3C98A8F0
+"</string>
+    <string name="81647CA1">"\bPrimeira linha\b
+
+Para liberar o trem do depósito, certifique-se de que tem 
+%0 janela de detalhes do depósito aberta. 
+Depois abra os detalhes da locomotiva.
+
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hClique\h no \hdepósito\h para abrir os detalhes. 
+
+\hClique\h no \hícone\h da locomotiva \i9DD80B63 para abrir os detalhes do trem.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 7/8
++ 40 \i3C98A8F0"</string>
+    <string name="8213CFC0">"FXAA"</string>
+    <string name="8213CFC1">"SMAA"</string>
+    <string name="8213CFCF">"Anti serrilhado"</string>
+    <string name="82536E16">"Escritório de design para seus engenheiros projetarem novas locomotivas. Desbloqueia o 2º estágio das pequenas locomotivas a vapor."</string>
+    <string name="826BE719">"Velocidade máxima"</string>
+    <string name="82CC017A">"Sistema"</string>
+    <string name="83035D0E">"Usina de aquecimento"</string>
+    <string name="831DFC30">"Volume de efeitos sonoros"</string>
+    <string name="832992D0">"altura"</string>
+    <string name="83C88E9D">"Ordens"</string>
+    <string name="8423FFC1">"Modificar terreno"</string>
+    <string name="842DFC20">"Sons"</string>
+    <string name="84411CCA">"Modo janela"</string>
+    <string name="8451DFFC">"\bEdição de terreno\b
+
+Muito bem! Você concluiu a tarefa. Experimente também as outras ferramentas de terreno, depois colete sua recompensa.
+\i9862ABCC \i1A49118F \iC5A0E0B8 \i516EE71F
+ 
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 4/4"</string>
+    <string name="8456AA0C">"Você tem certeza?"</string>
+    <string name="863AA0D0">"Tipo de túnel"</string>
+    <string name="8754DFFC">"Conquistas"</string>
+    <string name="876AAC01">"Configuração do jogo"</string>
+    <string name="8785B4A6">"Velocidade máxima do jogo"</string>
+    <string name="8789CBBC">"Parado"</string>
+    <string name="8835AB86">"Túnel de pedra"</string>
+    <string name="88477DC9">"Produção do ano passado"</string>
+    <string name="885221DD">"Detalhe de objeto"</string>
+    <string name="887DF359">"Autores deste jogo"</string>
+    <string name="88998108">"\bPrimeira linha\b
+
+Agora coloque uma estação perto da cidade. Por enquanto, o raio de alcance da estação é de apenas 2 blocos. Talvez você consiga melhorar isso depois, usando melhorias de estação.
+
+Construa a primeira estação perto de %0 
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Coloque a estação \hclicando\h e \harrastando\h o \hbotão esquerdo do mouse\h em terreno plano perto da cidade.  
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 0/8
++ 40 \i3C98A8F0"</string>
+    <string name="88998109">"\bPrimeira linha\b
+
+Agora precisamos de uma segunda estação também.
+
+Esta ficará perto de %0 
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Coloque a estação \hclicando\h e \harrastando\h o \hbotão esquerdo do mouse\h em terreno plano perto da cidade.  
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 1/8
++ 40 \i3C98A8F0"</string>
+    <string name="88A0CCF0">"1 \i4C98A8F0"</string>
+    <string name="88A0CCF1">"2 \i4C98A8F0"</string>
+    <string name="88A0CCF2">"5 \i4C98A8F0"</string>
+    <string name="88A0CCF3">"10 \i4C98A8F0"</string>
+    <string name="88A0CCFC">"Juros do empréstimo"</string>
+    <string name="88AC29ED">"Melhores Gráficos"</string>
+    <string name="88CCDD20">"Entrar no servidor"</string>
+    <string name="88CCDD21">"Iniciar novo jogo multijogador
+Convide seus amigos para jogar juntos em um único mapa."</string>
+    <string name="88D313A1">"Velocidade normal do jogo"</string>
+    <string name="88DDFF99">"Indústria"</string>
+    <string name="88DFC552">"Novo Processo de Produção"</string>
+    <string name="89006947">"Plataforma"</string>
+    <string name="89035530">"Os escritórios administrativos permitem que a mina de ferro funcione de forma mais eficiente."</string>
+    <string name="89035531">"Graças ao aumento no espaço de armazenamento do minério de ferro extraído, 
+a eficiência do edifício aumentará."</string>
+    <string name="89035532">"Os suportes de madeira nos túneis permitem mineração mais rápida, aumentando a produção de minério de ferro."</string>
+    <string name="8962CCF0">"500 \i4C98A8F0"</string>
+    <string name="8962CCF1">"1000 \i4C98A8F0"</string>
+    <string name="8962CCF2">"2000 \i4C98A8F0"</string>
+    <string name="8962CCF3">"5000 \i4C98A8F0"</string>
+    <string name="8962CCFC">"Empréstimo inicial"</string>
+    <string name="8962CCFD">"Valor do empréstimo no início do jogo"</string>
+    <string name="89867134">"Construir infraestrutura rodoviária"</string>
+    <string name="89876DDF">"Trocar retrato"</string>
+    <string name="8A2CB42D">"Fábrica de cimento"</string>
+    <string name="8A6B8EA4">"Monotrilho
+Ferrovia especial
+para trens muito rápidos."</string>
+    <string name="8BA355B4">"O hotel aumenta o número máximo de passageiros em espera nesta estação."</string>
+    <string name="8C65121A">"Vagões"</string>
+    <string name="8D7072C8">"Armazéns aumentam a capacidade máxima de armazenamento nesta estação."</string>
+    <string name="902EEFD0">"Infraestrutura vendida"</string>
+    <string name="90350FFF">"Dispositivo de entrada"</string>
+    <string name="90501AA0">"O trem %0 não consegue encontrar um caminho até seu próximo destino."</string>
+    <string name="90684903">"O armazém %0 está cheio."</string>
+    <string name="90689041">"%0 está parado em um sinal há muito tempo."</string>
+    <string name="90689333">"O trem %0 é inútil."</string>
+    <string name="906CC020">"Você não receberá tokens de tecnologia por transportar passageiros, mas eles fornecerão tokens de dinheiro para expandir seu império."</string>
+    <string name="906CC021">"Um trem atendendo uma linha simples com apenas duas estações conseguirá traçar uma rota sozinho, e não precisará de ordens."</string>
+    <string name="906CC022">"Você pode usar os controles de velocidade do jogo na barra de ferramentas para acelerar a progressão."</string>
+    <string name="906CC023">"Ferrovias não precisam ser simples! Use sinais para criar junções e cruzamentos complexos."</string>
+    <string name="906CC024">"Cuidado ao forçar trens a passar por sinais vermelhos! Isso pode causar acidentes."</string>
+    <string name="906CC025">"Se um bloco estiver coberto por rocha, ele é íngreme demais para construir uma ferrovia."</string>
+    <string name="906CC026">"Não tenha medo de editar o terreno se precisar. Mas não se esqueça: isso custa dinheiro!"</string>
+    <string name="906CC027">"Você pode pegar mais dinheiro na janela de finanças, acessível clicando no ícone no canto inferior esquerdo da tela."</string>
+    <string name="906CC028">"Faça uma pausa e planeje seu próximo movimento pausando o jogo."</string>
+    <string name="906CC029">"Leva mais tempo para carregar totalmente um trem que é muito longo para a plataforma da estação."</string>
+    <string name="906CC030">"A fábrica de ferramentas gera tokens de tecnologia. Você precisará deles para progredir no jogo."</string>
+    <string name="906CC031">"Richard Trevithick construiu a primeira locomotiva a vapor em Penydarren, País de Gales, em 1804."</string>
+    <string name="906CC032">"Thomas Newcomen inventou a primeira máquina a vapor em 1712, mas foram os projetos posteriores de James Watt que impulsionaram a revolução industrial."</string>
+    <string name="906CC033">"Pouco dinheiro? Seus trens vão desacelerar se você não puder pagar o combustível."</string>
+    <string name="906CC034">"Algo no caminho? Não se esqueça de que você pode construir pontes e túneis!"</string>
+    <string name="906CC035">"Um trem só vai carregar em uma estação se tiver os vagões certos para a carga em espera."</string>
+    <string name="906CC036">"Fique de olho em novas locomotivas e vagões. Eles são mais rápidos, mais potentes e têm maior capacidade."</string>
+    <string name="906DFF0E">"Setas de sinal transparentes"</string>
+    <string name="90895501">"Primeiro trem chegou em %0."</string>
+    <string name="9090FCC0">"Escritórios"</string>
+    <string name="9090FCC2">"Suportes de madeira no túnel"</string>
+    <string name="909DFC09">"Dois trens colidiram %0 e %1 !"</string>
+    <string name="909DFC0A">"Dois trens colidiram %0 e %1 matando %2 pessoas a bordo!"</string>
+    <string name="909DFC1B">"Veículo %0 destruído pelo trem %1!"</string>
+    <string name="909DFC1C">"Veículo %0 destruído pelo trem %1 matando %2 pessoas a bordo!"</string>
+    <string name="90A0CED9">"O carvão é queimado para gerar calor,
+que é vendido e distribuído às cidades."</string>
+    <string name="911DC320">"Volume da música"</string>
+    <string name="913DF002">"Trens"</string>
+    <string name="916428BB">"Combustível dos veículos"</string>
+    <string name="91C012A1">"Ajusta a velocidade do cursor"</string>
+    <string name="91E012A0">"Sensibilidade do mouse"</string>
+    <string name="91E5B675">"Armazenamento
+do lenhador"</string>
+    <string name="920175F5">"Não é possível construir túneis um sobre o outro."</string>
+    <string name="930175F4">"Inclinação incorreta"</string>
+    <string name="930175F6">"O túnel está muito próximo da superfície"</string>
+    <string name="930ACEDC">"Cidades"</string>
+    <string name="931057FF">"Madeira processada é usada
+para fabricar móveis de luxo"</string>
+    <string name="931175F5">"Peso"</string>
+    <string name="931175F6">"Peso total"</string>
+    <string name="931175F7">"t"</string>
+    <string name="93D47D26">"Carga"</string>
+    <string name="93DA0EF0">"Atual"</string>
+    <string name="94213446">"Informações básicas"</string>
+    <string name="94213447">"Bem-vindo"</string>
+    <string name="94213448">"\bBem-vindo ao \hMashinky\h!\b
+
+Você é o proprietário de uma pequena empresa de transporte. Para ter sucesso, precisará construir trilhos, pesquisar e comprar os veículos mais recentes, transportar mercadorias e passageiros. O objetivo é construir um império de transporte e ganhar o máximo de tokens possível. Boa sorte!
+
+Esta é sua primeira missão. Aqui você aprenderá sobre os diferentes tipos de missões em Mashinky. Ao concluí-la, passaremos para os controles do jogo e os conceitos básicos.
+ 
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hClique\h no \iA3930C07 \hboutão ok\h para ler sobre missões e coletar sua primeira recompensa.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
++ 10 \i3C98A8F0
+Progresso: 0/1"</string>
+    <string name="94E911A9">"Sala de Espera"</string>
+    <string name="95B79B00">"Densidade da indústria"</string>
+    <string name="960057A1">"Despesas dos veículos e renda das estações"</string>
+    <string name="96025805">"Outras Receitas e Despesas"</string>
+    <string name="96749FF9">"Oficina de locomotivas"</string>
+    <string name="96FC8BB6">"cv"</string>
+    <string name="97179E32">"Alojamento para trabalhadores da serraria.
+Aumenta a produção."</string>
+    <string name="9786AAA6">"Remover comando
+Escolha um comando na lista de ordens para removê-lo"</string>
+    <string name="9830EE0E">"Despesas / Receita"</string>
+    <string name="983FFDEC">"Profundidade de Campo"</string>
+    <string name="98433200">"Passageiro"</string>
+    <string name="98433201">"Saco de Correspondência"</string>
+    <string name="98433202">"Barril de Óleo"</string>
+    <string name="98433203">"Urânio"</string>
+    <string name="98433204">"Tora"</string>
+    <string name="98433205">"Madeira"</string>
+    <string name="98433206">"Barril de Diesel"</string>
+    <string name="98433207">"Minério de Ferro"</string>
+    <string name="98433208">"Carvão"</string>
+    <string name="98433209">"Calcário"</string>
+    <string name="9843320A">"Lingote de Ferro"</string>
+    <string name="9843320B">"Barra de Aço"</string>
+    <string name="9843320C">"Supercondutor"</string>
+    <string name="9843320D">"Saco de Cimento"</string>
+    <string name="9843320E">"Areia"</string>
+    <string name="9843320F">"Ouro"</string>
+    <string name="98433210">"Ferramentas"</string>
+    <string name="98433211">"Máquinas"</string>
+    <string name="98433212">"Motores"</string>
+    <string name="98433213">"Mercadorias"</string>
+    <string name="98433300">"Token de dinheiro"</string>
+    <string name="98433301">"Token de tecnologia da madeira"</string>
+    <string name="98433302">"Token de tecnologia do carvão"</string>
+    <string name="98433303">"Token de tecnologia do ferro"</string>
+    <string name="98433304">"Token de tecnologia do diesel"</string>
+    <string name="98433305">"Token de tecnologia do aço"</string>
+    <string name="98433306">"Token de tecnologia da eletricidade"</string>
+    <string name="98433307">"Token de tecnologia do concreto"</string>
+    <string name="98433308">"Token de tecnologia do supercondutor"</string>
+    <string name="98632FB0">"Esquema de controle"</string>
+    <string name="98632FC0">"Padrão"</string>
+    <string name="98632FC1">"Alternativo"</string>
+    <string name="98632FD0">"O esquema padrão usará o botão [direito do mouse] para mover a câmera
+e o botão [meio do mouse] para girar."</string>
+    <string name="98632FD1">"O esquema alternativo usará o botão [meio do mouse] para mover a câmera
+e o botão [direito do mouse] para girar."</string>
+    <string name="9863DCCC">"Velocidade de jogo mais rápida"</string>
+    <string name="9865DFBB">"Outros"</string>
+    <string name="9870DEF0">"Fábrica de ferramentas agrícolas"</string>
+    <string name="987125DC">"Não é possível subir com trecho diagonal"</string>
+    <string name="987643DD">"Apagar tudo"</string>
+    <string name="9879EED0">"Dificuldade"</string>
+    <string name="9879EED1">"Fácil"</string>
+    <string name="9879EED2">"Normal"</string>
+    <string name="9879EED3">"Difícil"</string>
+    <string name="9879EED4">"Personalizado"</string>
+    <string name="9879EEDE">"Habilitado"</string>
+    <string name="9879EEDF">"Desabilitado"</string>
+    <string name="987ADC00">"Construir armazenamento adicional
+aumenta a carga total que
+uma estação pode manipular."</string>
+    <string name="987DDE05">"Instalações para fabricar ferramentas modernas
+para uso na agricultura."</string>
+    <string name="988DC00C">"Depósito de aquecimento"</string>
+    <string name="988DE0A0">"Arrastar / Soltar"</string>
+    <string name="988DE0A1">"Segure [botão esquerdo do mouse] para construir"</string>
+    <string name="988DE0A2">"Clique ou segure [botão esquerdo do mouse] para remover"</string>
+    <string name="988DE0A3">"Despesas extras devido à remoção de árvores."</string>
+    <string name="988EEDE9">"Fábrica de chapas metálicas"</string>
+    <string name="988EEDEA">"Alto-forno"</string>
+    <string name="988EEDEB">"Esta expansão aumenta a variedade de produtos que a fundição pode fornecer."</string>
+    <string name="988EEDEC">"Altos-fornos fundem ferro de forma mais eficiente, com menos desperdício de material."</string>
+    <string name="9898EDDE">"Terreno"</string>
+    <string name="98C0AABC">"Vender"</string>
+    <string name="98DAAC14">"Veículos vendidos"</string>
+    <string name="98DEF980">"Meses"</string>
+    <string name="98DEF981">"Trimestres"</string>
+    <string name="98DEF982">"Anos"</string>
+    <string name="98DEF983">"Alternar gráfico"</string>
+    <string name="98DEF984">"Filtrar"</string>
+    <string name="98DEF985">"Todos"</string>
+    <string name="98E0AD32">"Renda de missões"</string>
+    <string name="98F0AAC0">"Muito próximo de outro edifício"</string>
+    <string name="99006947">"Caixa de Sinais"</string>
+    <string name="99006948">"Vagonete de carvão"</string>
+    <string name="99006949">"Vagonete de minério de ferro"</string>
+    <string name="9922DDE0">"Parte do empréstimo"</string>
+    <string name="993EEDF0">"X"</string>
+    <string name="993EEDF1">"Inverte movimento horizontal do mouse"</string>
+    <string name="995BB0F5">"Enviar veículo para o depósito."</string>
+    <string name="996654DD">"Mundo"</string>
+    <string name="9980CC90">"Terreno"</string>
+    <string name="9980CC92">"Edição de terreno"</string>
+    <string name="9980D000">"Logo"</string>
+    <string name="9980D001">"Canto superior direito"</string>
+    <string name="9980D002">"Canto superior esquerdo"</string>
+    <string name="9980D003">"Canto inferior direito"</string>
+    <string name="9980D004">"Canto inferior esquerdo"</string>
+    <string name="9980D009">"Predefinições de distância de visão"</string>
+    <string name="998898EE">"Aguardar até carregar totalmente
+Adicione este comando após uma estação para forçar o trem a esperar ser totalmente carregado antes de partir."</string>
+    <string name="998DCC40">"Desligado"</string>
+    <string name="998DCC41">"1/hora"</string>
+    <string name="998DCC42">"1/10 min"</string>
+    <string name="998DCC43">"1/min"</string>
+    <string name="998DCC4A">"Salvamento automático"</string>
+    <string name="998DDCC0">"Renomear"</string>
+    <string name="998DDCC1">"Desbloquear câmera"</string>
+    <string name="999CDCCC">"\bPrimeira linha\b
+
+Agora a parte difícil. Tente conectar as estações com trilhos.
+
+%0 e %1
+
+Não se preocupe, desta vez é de graça, então vá com calma. 
+Você pode usar a \i516EE71F escavadora para limpar um bloco, ou elevar \i9862ABCC ou abaixar \i1A49118F o terreno. Se precisar recomeçar, use a escavadora nas estações e na linha férrea.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hConstrua uma linha férrea\h entre as duas estações clicando e arrastando o \h[botão esquerdo do mouse]\h. Comece completando trechos curtos de cada vez. Isso ajudará a aprender a usar a ferramenta de construção de ferrovias e garantir que faça certo!
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 2/8
++ 40 \i3C98A8F0"</string>
+    <string name="99D9EDAD">"No depósito"</string>
+    <string name="9A07CBA0">"Custo"</string>
+    <string name="9A21115B">"Banco"</string>
+    <string name="9A25C899">"Aciaria"</string>
+    <string name="9B4A73F8">"Jogo carregado com sucesso"</string>
+    <string name="9C07CBA0">"Custo operacional"</string>
+    <string name="9C07CBA1">"Depósito"</string>
+    <string name="9C07CBA8">"Comprimento"</string>
+    <string name="9D8FC423">"Qualidade de sombra"</string>
+    <string name="9E8701EA">"Mina de carvão"</string>
+    <string name="A0C0D0B0">"Todos"</string>
+    <string name="A0C0D0B1">"Renda"</string>
+    <string name="A0C0D0B2">"Despesas"</string>
+    <string name="A13013C8">"Ir para depósito"</string>
+    <string name="A199292F">"Jogo"</string>
+    <string name="A1A18AA4">"Outros"</string>
+    <string name="A1D03BD2">"Veículos comprados"</string>
+    <string name="A2E03BD2">"Infraestrutura comprada"</string>
+    <string name="A3242A23">"Igreja arruinada"</string>
+    <string name="A3247122">"Cidade"</string>
+    <string name="A3D03BD2">"Balanço patrimonial"</string>
+    <string name="A3F42D72">"Pertence a outro proprietário"</string>
+    <string name="A4275F23">"Armazenamento de alimento para animais da floresta e equipamento para manejo florestal."</string>
+    <string name="A5D03BD2">"Manutenção de veículos"</string>
+    <string name="A73239BE">"Próximo"</string>
+    <string name="A743D57C">"Floresta"</string>
+    <string name="A8F30AB2">"Trilhos e estradas transparentes"</string>
+    <string name="A93971B3">"-- sem ordens --"</string>
+    <string name="AADB12FF">"Os passageiros ficam com fome esperando
+os trens - mantenha-os satisfeitos aqui."</string>
+    <string name="AC191250">"Oficina de ferramentas"</string>
+    <string name="AC937BD7">"Informações"</string>
+    <string name="ACB02138">"Depósito muito grande"</string>
+    <string name="ACBEA845">"Elevação"</string>
+    <string name="ACD5578D">"Recomendado para seu primeiro jogo!"</string>
+    <string name="ACD5578E">"Configuração de mapa recomendada para o primeiro jogo."</string>
+    <string name="AD7ABAD5">"Graças às plataformas elevadas e mais seguras,
+todos os trens podem passar pela estação
+sem reduzir a velocidade."</string>
+    <string name="AF56184D">"Expulsar jogador"</string>
+    <string name="AF637137">"Loja no local permitindo que a serraria
+venda produtos diretamente."</string>
+    <string name="B2A62732">"Capacidade"</string>
+    <string name="B2D03BD2">"Veículos vendidos"</string>
+    <string name="B3247123">"Casa"</string>
+    <string name="B53E50DD">"Contagens"</string>
+    <string name="B60A197A">"Saldo"</string>
+    <string name="B743477C">"Serraria"</string>
+    <string name="B8E66B7D">"Ativos"</string>
+    <string name="BA0E8D5C">"Empréstimo"</string>
+    <string name="BA399391">"Guindaste aumenta a velocidade de carregamento e descarregamento de materiais."</string>
+    <string name="BA8F15F2">"Produz"</string>
+    <string name="BA933199">"%x %X"</string>
+    <string name="BA972373">"Edifício muito grande"</string>
+    <string name="BAF77699">"Loja de brinquedos"</string>
+    <string name="BCBC478B">"\bPrimeira linha\b
+
+Perfeito. Agora escolha a aba \hmotores\h.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hAbra\h a aba \hmotores\h. É o \hícone\h destacado \i7EFC708B na janela do depósito.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 5/8
++ 40 \i3C98A8F0"</string>
+    <string name="BDE23947">"Estacionamento"</string>
+    <string name="BDE897AD">"Renda das estações"</string>
+    <string name="BE79197B">"Pular"</string>
+    <string name="C0399682">"Trem"</string>
+    <string name="C0A22B27">"Galpão para armazenamento e reparo de equipamentos de mineração aumenta a taxa de produção de carvão em 20%."</string>
+    <string name="C1116BCB">"Recompensas de missões"</string>
+    <string name="C2A62732">"Especial"</string>
+    <string name="C2D03BD2">"Renda dos veículos"</string>
+    <string name="C330112B">"Estações"</string>
+    <string name="C4024142">"Túnel"</string>
+    <string name="C687098A">"Receita"</string>
+    <string name="C8EC2F99">"Legendas transparentes"</string>
+    <string name="C9A623DA">"Cruzamento de trilhos errado"</string>
+    <string name="C9A97095">"Pronto"</string>
+    <string name="CA0CAF44">"\bPrimeira linha\b
+
+Vamos comprar um trem!
+
+Abra o depósito clicando nele. Você precisará \hcancelar a construção de ferrovia\h primeiro. Selecione o ícone novamente ou clique com o \h[botão direito do mouse]\h.
+
+Clique neste botão para ir ao depósito: %0
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hAbra\h o depósito clicando nele.
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 5/8
++ 40 \i3C98A8F0"</string>
+    <string name="CA4FAC59">"Edifício no caminho"</string>
+    <string name="CB50881E">"Jogo salvo com sucesso"</string>
+    <string name="CBBC04C1">"Esperando"</string>
+    <string name="CBCB3321">"Não é possível subir com trecho de estação"</string>
+    <string name="CCF97333">"Alojamento de Funcionários"</string>
+    <string name="CD349CF9">"OK"</string>
+    <string name="CF115B8D">"Limpar registro"</string>
+    <string name="D01144DF">"Oficina de locomotivas"</string>
+    <string name="D056EF99">"Lagos"</string>
+    <string name="D21ABDC1">"Saldo"</string>
+    <string name="D21ABDC2">"Informações da sua empresa"</string>
+    <string name="D27A69BE">"Pedir empréstimo"</string>
+    <string name="D28830BF">"Quitar"</string>
+    <string name="D432477C">"Correio"</string>
+    <string name="D689E0F0">"Veículos comprados"</string>
+    <string name="D6FCE0B6">"Virar trem (somente quando parado)"</string>
+    <string name="D7A450BB">"Erro desconhecido"</string>
+    <string name="D7A450BD">"Muito próximo de outra estação"</string>
+    <string name="D837A90A">"Notícias"</string>
+    <string name="D8B4B050">"\bPrimeira linha\b
+
+Uau, parabéns! Você conseguiu! 
+
+Agora, vamos adicionar um depósito para podermos comprar um trem!
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+Escolha \hConstrução de Depósito\h. É o \hícone\h destacado \iEAEB89AA na barra de ferramentas.     
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 3/8
++ 40 \i3C98A8F0"</string>
+    <string name="D9175222">"Excluir"</string>
+    <string name="D97B9905">"Espaço insuficiente"</string>
+    <string name="D97B9907">"Veículo no caminho"</string>
+    <string name="D9CC0E7D">"Descarregar"</string>
+    <string name="D9FC03AD">"Tokens"</string>
+    <string name="DA21CC99">"Pedreira de areia"</string>
+    <string name="DBC87933">"Suportes de túnel de madeira"</string>
+    <string name="DC400F11">"0.621371192"</string>
+    <string name="DC400F12">"mph"</string>
+    <string name="DCCABCDE">"Inicia editor de mapas e cenários
+Construção livre e tokens ilimitados"</string>
+    <string name="DCF050C9">"Ferrovia
+Ferrovia básica.
+Limite de velocidade mais baixo."</string>
+    <string name="DDA0CCF0">"0 \i4C98A8F0"</string>
+    <string name="DDA0CCF1">"1000 \i4C98A8F0"</string>
+    <string name="DDA0CCF2">"5000 \i4C98A8F0"</string>
+    <string name="DDA0CCF3">"10000 \i4C98A8F0"</string>
+    <string name="DDA0CCFC">"Empréstimo adicional"</string>
+    <string name="DDA0CCFD">"Valor máximo acima do empréstimo inicial que o jogador pode pedir"</string>
+    <string name="DDCC4412">"Créditos"</string>
+    <string name="DE9DEA0B">"Fora da área jogável"</string>
+    <string name="DE9DEA0C">"Configurações"</string>
+    <string name="DE9DEA0D">"Configuração de idioma, gráficos, jogo e som"</string>
+    <string name="DEC321DF">"Equilibrado"</string>
+    <string name="DFC07DCC">"Edifício de armazenamento"</string>
+    <string name="E030CCFC">"Conexão automática de depósito"</string>
+    <string name="E042AC64">"Ferrovia de alta velocidade
+Ferrovia melhorada
+Limite de velocidade maior."</string>
+    <string name="E536A12B">"Processos"</string>
+    <string name="E5693D66">"Vender"</string>
+    <string name="E68D987E">"Ocultar interface do usuário"</string>
+    <string name="E7432F56">"Aceita"</string>
+    <string name="E7452728">"Lista de trens"</string>
+    <string name="E78C3D39">"Informações"</string>
+    <string name="E7CA232D">"Salvar"</string>
+    <string name="E8442739">"Tecnologia"</string>
+    <string name="E8452629">"Sinal de bloco (semaforo)
+Tipo de sinal básico que permite apenas um
+trem no mesmo bloco ao mesmo tempo."</string>
+    <string name="E8452728">"Ferrovia eletrificada 
+Construa infraestrutura ferroviária."</string>
+    <string name="E8452739">"Trilho Maglev
+Construa infraestrutura ferroviária."</string>
+    <string name="E8453729">"Abaixar terreno"</string>
+    <string name="E8552719">"Reprodutor de música"</string>
+    <string name="E8652729">"Multijogador"</string>
+    <string name="E9BE27A6">"Empréstimo"</string>
+    <string name="EA2502D0">"Indústrias"</string>
+    <string name="EDFFD120">"Não é possível subir com trecho de depósito"</string>
+    <string name="EE743FEA">"Tamanho do mapa gerado"</string>
+    <string name="EEEEE178">"\bPrimeira linha\b
+
+Você compra um motor clicando nele. Vamos fazer isso agora! Compre um \h2-6-0 Porter\h.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hCompre\h um \h2-6-0 Porter\h \i9DD80B63
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 5/8
++ 40 \i3C98A8F0"</string>
+    <string name="EF294904">"st"</string>
+    <string name="EFF2331B">"Carregar jogo"</string>
+    <string name="F011298E">"Extensões / Mods"</string>
+    <string name="F1BFF6A3">"Ferrovia de alta velocidade 
+Construa infraestrutura ferroviária"</string>
+    <string name="F20F2654">"Arquivo"</string>
+    <string name="F44789CA">"\bPrimeira linha\b
+
+Estas estações precisam ser conectadas por uma linha férrea.
+ 
+%0 e %1 
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hSelecione\h a ferramenta de \hconstrução ferroviária\h. É o \hícone\h destacado \i02D833B5 na barra de ferramentas. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 2/8
++ 40 \i3C98A8F0"</string>
+    <string name="F44789CB">"\bPrimeira linha\b
+
+Agora precisamos conectar %0 com um trilho entre as estações.
+
+\c484539\bRequisito:\b\c
+\iDEAFDEAF
+\hEscolha categoria\h para \hconstruir ferrovia\h. É o \hícone\h destacado \i02D833B5 na barra de ferramentas. 
+
+\c484539\bRecompensa:\c\b
+\iDEAFDEAF
+Progresso: 4/8
++ 40 \i3C98A8F0"</string>
+    <string name="F66DDF6E">"Pular para o próximo comando na lista de ordens do trem."</string>
+    <string name="F682A214">"Tutorial"</string>
+    <string name="F87D32D0">"Rotacionar com [pressione meio do mouse] / [M]"</string>
+    <string name="F87D32D1">"Rotacionar com [pressione botão direito do mouse] / [M]"</string>
+    <string name="F87D32D2">"Escolher direção com [clique esquerdo do mouse]"</string>
+    <string name="F99752D0">"Música"</string>
+    <string name="FC1DADA4">"Locomotivas a vapor maiores, mais rápidas e mais potentes são projetadas e produzidas aqui."</string>
+    <string name="FC4D911B">"Edifício"</string>
+    <string name="FD2D97CB">"Uma instalação especial de floresta onde árvores em crescimento 
+são protegidas de animais e do clima."</string>
+    <string name="FD654AC1">"Pausar jogo"</string>
+    <string name="FDD0E90A">"Taxa de produção"</string>
+    <string name="FDEC983F">"VSync"</string>
+    <string name="FEEFC420">"SSAO"</string>
+    <string name="FEEFC423">"Oclusão ambiental"</string>
+    <string name="FF885511">"Distância de visão"</string>
+    <string name="FFB125D1">"Ponte de madeira"</string>
+</resources>
+<resources name="0F8DABBC" caption="Portuguêss" icon="FBCC4BEF">
+    <string name="00000000">"-- Texto não definido --"</string>
+    <string name="00AA2000">"\bNão tem dinheiro suficiente?\b
+
+Se você tem pouco dinheiro, você pode pedir um pouco emprestado clicando em \i3C98A8F0 no canto inferior esquerdo da tela."</string>
+    <string name="00AA2010">"Não tem dinheiro suficiente?"</string>
+    <string name="00AA2020">"Clique em OK"</string>
+    <string name="00AAAA01">"%0
+ +%1"</string>
+    <string name="00AAAFF1">"%0 / %1  %2
+%3 / %4  %5"</string>
+    <string name="00C14924">"Local para o carvão extraído.
+Aumenta a velocidade de produção em 50%."</string>
+    <string name="0188AD15">"Instalações básicas para cargas. Aumenta a velocidade de carga e descarga. Também aumenta a capacidade da estação."</string>
+    <string name="019C5397">"Hotel"</string>
+    <string name="01AAAA00">"%0 %2
+ +%1   +%3"</string>
+    <string name="02414249">"Menu principal"</string>
+    <string name="043BCA75">"Usado para fazer carvão, queimando madeira sem usar oxigênio."</string>
+    <string name="04D77988">"Estender a serraria com o armazém permitirá maior capacidade de armazenamento de matérias-primas e de produtos."</string>
+    <string name="05EE743F">"Aprimoramentos"</string>
+    <string name="0623CBCC">"Restaurante"</string>
+    <string name="06A5739A">"Mina de urânio"</string>
+    <string name="078DDBA1">"Bistrô"</string>
+    <string name="07CBA052">"Ilhas"</string>
+    <string name="07CBA05A">"Gerar novo mapa"</string>
+    <string name="07FAF020">"Recompensa"</string>
+    <string name="08ADD10E">"Atualização da garagem. Projeto de escritórios centrais para seus engenheiros desenvolverem novas locomotivas. Desbloqueia máquinas a vapor ainda maiores do 3º estágio de locomotivas a vapor."</string>
+    <string name="0CD60B0F">"Capacidade"</string>
+    <string name="0D97427C">"Graças ao estacionamento da estação, as pessoas de áreas distantes também poderão usar esta estação."</string>
+    <string name="0D9AC901">"Passarela"</string>
+    <string name="0DE9BB73">"Plataforma elevada"</string>
+    <string name="10C0AB17">"Melhor escoramento dos túneis permitirá um progresso de mineração mais rápido e, consequentemente, aumentará a produção de carvão."</string>
+    <string name="10DDEF10">"Ótimo
+
+Agora, assim podemos girar a câmera,
+tente mover a câmera.
+
+Você pode fazer isso pelas [setas do teclado].
+␣"</string>
+    <string name="111111CC">"Construa a Garagem #EAEB89AA na área realçada.
+
+Escolha o local onde você será capaz de se conectar
+a garagem com o resto da via já construída.
+
+Não esqueça que você pode usar #9862ABCC #1A49118F #516EE71F à vontade.
+␣"</string>
+    <string name="118833CB">"Agora escolha a aba para comprar vagões na janela da garagem.
+É aquele com o ícone destacado #8DF01ACB
+␣"</string>
+    <string name="123BBCD4">"Correto
+
+Agora, para aumentar o zoom,
+gire a [roda do mouse para cima]
+␣ "</string>
+    <string name="12446190">"Voltar"</string>
+    <string name="12887FCC">"Escritório de projetos"</string>
+    <string name="128E7CC6">"Ponte"</string>
+    <string name="12A00010">"Início da Era do Vapor"</string>
+    <string name="12A00020">"Pesquisa: %0 %
+Ano: %2. %1. %3"</string>
+    <string name="12A00021">"Pesquisa: %0 %"</string>
+    <string name="12A00022">"Ano: %0. %1. %2 / %3.%4.%5"</string>
+    <string name="12A10000">"\bPrimeiros passageiros\b
+
+Esta é uma oportunidade única para a nossa empresa! Não existe qualquer infrastrutura de transportte aqui. Deviamos tirar vantagem disto.
+
+Eu acho que a melhor coisa seria começar a mover passageiros. É uma maneira barata de fazer algum dinheiro e por a tua empresa a andar.
+
+Abner Doublebuy
+Consultor
+
+\iDEAFDEAF
+Transporta %1\i1BE1510B passageiros para qualquer cidade
+\iDEAFDEAF
+Progresso: %0/%1
+Prémio: %2%3"</string>
+    <string name="12A10001">"\bPrimeiros Passageiros\b
+
+Continua assim! O estado está interessado em expandir a infrastrutura também, por isso recebemos uma pequena quantia de dinheiro. Podes investi-lo na expansão da rede de transporte e procurar por outras fontes de lucro, tal como a importação de troncos e carvão.
+
+
+\c484539\bRequesito satisfeito:\b\c
+\iDEAFDEAF
+Transporta %0 passageiros para qualquer cidade
+
+\c484539\bColeta o prémio:\c\b
+\iDEAFDEAF"</string>
+    <string name="12A10010">"Primeiros passageiros"</string>
+    <string name="12A10020">"Progresso: %0 / %1"</string>
+    <string name="12A10021">"Colete sua recompensa"</string>
+    <string name="12A20010">"Entrega de troncos"</string>
+    <string name="12A20020">"Progresso: %0 / %1"</string>
+    <string name="12A20021">"Colete sua recompensa:"</string>
+    <string name="12A20030">"%0
++%1"</string>
+    <string name="12AB0000">"\bInício da Era do Vapor (I.)\b
+
+Os nossos engenheiros dizem estar perto de grandes melhoramentos dos motores a vapor, graças ás últimas descobertas em metalúrgia e na abertura da primeira fundição na nossa região.
+
+Com isso, eles poderão construir maiores e mais rápidas locomotivas a vapor. Eles apenas precisam dos recursos necessários para os vários anos de desenvolvimento necessário.
+
+\c484539\bRequesitos:\b\c
+\iDEAFDEAF
+Investe %0 \i98A68565 %1 \i729B3189
+
+\c483539\bTempo para a próxima Era:\b\c
+\iDEAFDEAF
+%3. %2. %4/ %6. %5. %7
+
+\c484539\bPrémio:\c\b
+\iDEAFDEAF
++ Entrar na Era do Vapor
+
+\c484539\bPrémio Bónus:\c\b
+\c484539 (Apenas se investires em novas técnologias!)\c
+\iDEAFDEAF
++ 20 \iA1711D23 
++ Extensão da Fundição
+
+\c484539\bInvestimento:\b\c
+\iDEAFDEAF
+
+
+"</string>
+    <string name="12AB1000">"\bInício da Era do Vapor (I.)\b
+Os nossos engenheiros dizem estar perto de grandes melhoramentos dos motores a vapor, graças ás últimas descobertas em metalúrgia e na abertura da primeira fundição na nossa região.
+
+Com isso, eles poderão construir maiores e mais rápidas locomotivas a vapor. Eles apenas precisam dos recursos necessários para os vários anos de desenvolvimento necessário.
+
+\c484539\bRequesitos:\b\c
+\iDEAFDEAF 
+Investe %0 \i98A68565 %1 \i729B3189
+
+\c484539\bPrémio:\c\b
+\iDEAFDEAF
++ Entrar na Era do Vapor
+
+\c484539\bInvestimento:\b\c
+\iDEAFDEAF"</string>
+    <string name="12AB2000">"\bInício da Era do Vapor (I.)\b 
+
+Os nossos engenheiros dizem estar perto de grandes melhoramentos dos motores a vapor, graças ás últimas descobertas em metalúrgia e na abertura da primeira fundição na nossa região. 
+
+Com isso, eles poderão construir maiores e mais rápidas locomotivas a vapor. Eles apenas precisam dos recursos necessários para os vários anos de desenvolvimento necessário.
+
+\c483539\bTempo para a próxima Era:\b\c \iDEAFDEAF
+%1.%0.%2 / %4.%3.%5"</string>
+    <string name="13489867">"Estrada
+Construir estrada"</string>
+    <string name="139E3965">"Novo jogo"</string>
+    <string name="139E3966">"Comece um novo jogo 
+com estes parâmetros."</string>
+    <string name="13ACD1C0">"Velocidade de carregamento"</string>
+    <string name="13CA2201">"Armazém de carvão"</string>
+    <string name="14358817">"Poço de petróleo"</string>
+    <string name="15DCF120">"Oficina"</string>
+    <string name="16632DC1">"Para construir uma garagem
+Escolha a categoria Ferrovia.
+Selecione o ícone #02D833B5 realçado na tela."</string>
+    <string name="17427C65">"Refinaria"</string>
+    <string name="177114DC">"Gráficos"</string>
+    <string name="178EEEBC">"Agora ligue a garagem com a via
+
+Tente ficar dentro da área destacada,
+onde é de graça agora.
+
+Não se esqueça que você ainda pode usar
+#9862ABCC #1A49118F #516EE71F"</string>
+    <string name="18770CAA">"Ações gratuitas:␣"</string>
+    <string name="18842119">"Estação de carga"</string>
+    <string name="1A23A4EA">"Fundição"</string>
+    <string name="1AA1B958">"Maquinário moderno a vapor aumentará a produção da serraria. No entanto, a serraria requererá suprimento adicional de carvão."</string>
+    <string name="1BD745BE">"Carregar jogo"</string>
+    <string name="1E894149">"Estação de energia elétrica"</string>
+    <string name="1FFC8875">"Idioma"</string>
+    <string name="2022DD1C">"Primeiro, selecione a categoria de ferramentas Ferrovia.
+É destacado o ícone #02D833B5 no painel superior.
+␣"</string>
+    <string name="211B6075">"Montanhas"</string>
+    <string name="23A00010">"Era do Vapor"</string>
+    <string name="23A00020">"Pesquisa: %0 %
+Ano: %1. %2. %3"</string>
+    <string name="23A00021">"Pesquisa: %0 %"</string>
+    <string name="23A00022">"Ano: %0. %1. %2 / %3.%4.%5"</string>
+    <string name="23A00023">"Fim do 
+Acesso Antecipado"</string>
+    <string name="23A40000">"\bExtensão do Depósito\b
+
+Agora que já tens dinheiro suficiente, podes construir a primeira extensão do depósito.
+
+Clica no depósito, e depois clica na aba de extensões."</string>
+    <string name="23A40010">"Extensão do Depósito"</string>
+    <string name="23A40020">"Constroi uma extensão do depósito."</string>
+    <string name="23AB0000">"\bEra do Vapor (II.)\b
+
+Os jornais escrevem cada vez mais sobre os avanços revolucionários do motor de combustão interna. Eles dizem nada de pó ou terra do carvão, a pura energia do futuro!
+
+Considerando o fato do país estar a planear a extração de petróleo, deviamos investir na pesquisa e mandar nossos engenheiros produzir um protótipo de uma locomotiva a diesel.
+
+\c484539\bRequesitos:\b\c
+\iDEAFDEAF
+Investe %0 \i98A68565  %1 \i729B3189  %2 \iA1711D23
+
+\c484539\bTempo para a próxima era:\b\c
+\iDEAFDEAF
+%4. %3. %5/ %7. %6. %8
+
+\c484539\bPrémio:\c\b
+\iDEAFDEAF
++ Entra no Inicio da Era Diesel
+
+\c484539\bInvestimento:\b\c
+\iDEAFDEAF"</string>
+    <string name="23AB1000">"\bEra do Vapor (II.)\b
+
+Os jornais escrevem cada vez mais sobre os avanços revolucionários do motor de combustão interna. Eles dizem nada de pó ou terra do carvão, a pura energia do futuro!
+
+Considerando o fato do país estar a planear a extração de petróleo, deviamos investir na pesquisa e mandar nossos engenheiros produzir um protótipo de uma locomotiva a diesel.
+
+\c484539\bRequesitos:\b\c
+\iDEAFDEAF
+Investe %0 \i98A68565  %1 \i729B3189  %2 \iA1711D23
+
+\c484539\bPrémio:\c\b
+\iDEAFDEAF
++ Entra no Inicio da Era Diesel
+
+\c484539\bInvestimento:\b\c
+\iDEAFDEAF"</string>
+    <string name="23AB2000">"\bEra do Vapor (II.)\b
+
+Os jornais escrevem cada vez mais sobre os avanços revolucionários do motor de combustão interna. Eles dizem nada de pó ou terra do carvão, a pura energia do futuro!
+
+Considerando o fato do país estar a planear a extração de petróleo, deviamos investir na pesquisa e mandar nossos engenheiros produzir um protótipo de uma locomotiva a diesel.
+
+\c484539\bTempo para a próxima era:\b\c
+\iDEAFDEAF
+%1.%0.%2 / %4.%3.%5"</string>
+    <string name="23AB3000">"\bFim da versão de Acesso Antecipado\b
+
+É tudo por agora!
+
+Chegaste ao final da versão de acesso antecipado de Mashinky!
+Podes continuar a jogar, mas não haverá mais missões ou era para completar, para já.
+
+\i8EB66346 \c484539O jogo final irá incluir:\c
+\iDEAFDEAF
+
+- 7 eras, desde a Era do Vapor ao Futuro
+- 16 tipos de carga diferentes e 21 industrias
+- Mais de 25 locomotivas e 40 vagões diferentes
+- Mais histórias, missões, desafios e eventos
+- Comboios controlados pelo jogador
+- Multijogador para até 8 pessoas
+- Suporte para Mods através da Steam Workshop(Sets de comboios, novas industrias, etc)
+- E muito mais... Incluindo planos para outros tipos de transporte!
+
+\iDEAFDEAF
+Por favor, tem em mente que isto ainda é um Alpha, ainda em desenvolvimento severo. Trabalhei neste jogo durante os ultimos 7 anos sozinho e agora, juntamente com a comunidade e pessoas talentosas à minha volta, nós apontamos para entregar o melhor jogo economico de sempre.
+
+Obrigado pelo vosso apoio!
+
+Jan Zeleny"</string>
+    <string name="24175C96">"Carregar"</string>
+    <string name="2441EC78">"Configurar jogo, Idioma, Frequência de auto salvamento"</string>
+    <string name="2A211475">"Mina de ouro"</string>
+    <string name="2E8791BC">"Mina de minério de ferro"</string>
+    <string name="2E889750">"Pedreira de calcário"</string>
+    <string name="2FC144AA">"Maglev
+Ferrovia mais rápida que usa
+levitação magnética para reduzir o atrito."</string>
+    <string name="3041DC70">"Configurações de Som e Música"</string>
+    <string name="314DF121">"Certifique-se de que mudou para
+
+modo Construção
+
+pressionando [espaço]
+ou usando o ícone acima #875DFA12␣"</string>
+    <string name="321BBB0C">"Excluir jogo salvo"</string>
+    <string name="32DDF0C2">"Inverter movimento vertical do mouse"</string>
+    <string name="342AC976">"Comprar novo"</string>
+    <string name="3441EC70">"Voltar ao menu anterior"</string>
+    <string name="3441EC7D">"Sair do jogo"</string>
+    <string name="3441EC7E">"Sair para a área de trabalho"</string>
+    <string name="3441EC7F">"Sair para o menu principal"</string>
+    <string name="3453DD1C">"Para editar o terreno
+
+Selecione o ícone #516EE71F no painel superior."</string>
+    <string name="347B8490">"Viaduto de pedra"</string>
+    <string name="3481ECC0">"Gráficos, Resolução, Efeitos."</string>
+    <string name="36A12BEB">"Tipo de terreno americano"</string>
+    <string name="37677411">"perto"</string>
+    <string name="37F20381">"Salvar / Carregar jogo"</string>
+    <string name="3965139E">"Gerar um mundo novo."</string>
+    <string name="3D2B4A77">"Próxima parada"</string>
+    <string name="425319AA">"Construção / Modo realístico
+[espaço]"</string>
+    <string name="432D24CA">"Ferrovia
+Construir infraestrutura ferroviária."</string>
+    <string name="432D24CB">"Via de monotrilho
+Construir infraestrutura ferroviária."</string>
+    <string name="432D24CC">"Plantar / Cultivar Carvalho"</string>
+    <string name="432D24CD">"Plantar / Cultivar Bordo"</string>
+    <string name="4410023C">"Área de carga e descarga"</string>
+    <string name="4451DFFC">"Feito! Você cumpriu sua tarefa.
+Você pode ligar seu trem em #116D2249 - #16FA7124
+Adicionar waypoints (pontos de destino) em #C44C89E4
+
+Colete sua recompensa.
+␣"</string>
+    <string name="46319B14">"Restaurante
+aumentará o lucro em 20% por cada passageiro que sai nesta estação."</string>
+    <string name="46371FA4">"Depósito"</string>
+    <string name="47710188">"Tente reduzir a elevação do terreno em qualquer lugar
+com o [botão esquerdo do mouse].
+
+Você também pode segurar o [botão esquerdo do mouse]
+e mover para selecionar área maior.
+␣"</string>
+    <string name="49630111">"Existem poucas ferramentas:
+Trator #516EE71F capaz de limpar os quadrados.
+Aumentar ou Reduzir a elevação #9862ABCC #1A49118F modificam o terreno
+Nivelar #C5A0E0B8 o terreno
+Tudo arrastando e soltando com o botão [mouse esquerdo].
+
+Precisamos da ferramenta Reduzir elevação #1A49118F."</string>
+    <string name="4CA49341">"Guindaste de carregamento"</string>
+    <string name="4D26326D">"Editor de Mundo"</string>
+    <string name="4D8BB050">"Agora escolha a ferramenta para Construir Estações
+É destacado o ícone #18EEB9CD no painel superior.
+␣"</string>
+    <string name="4E125366">"Edifício básico com uma área de espera para passageiros. Aumenta a velocidade de locomoção e aumenta o limite de passageiros que podem esperar. "</string>
+    <string name="4E993A09">"Viveiro de árvores"</string>
+    <string name="51B3F147">"Armazém"</string>
+    <string name="51DF84FC">"Muito bem! Você conheceu a sua primeira atribuição
+
+Neste jogo você pode obter vários Tokens.
+Dinheiro ou madeira, carvão, token de tecnologia do Ferro e muito mais.
+#3C98A8F0, #98A68565, #729B3189, #A1711D23, . . . ?
+
+A cada era você desbloqueará um Novo Token
+Agora pegue a sua merecida recompensa.
+␣"</string>
+    <string name="5401295A">"k"</string>
+    <string name="561200BE">"Controle de câmera
+
+Para reduzir o zoom,
+gire a [roda do mouse para baixo].
+␣ "</string>
+    <string name="56A797AC">"Fábrica de supercondutores"</string>
+    <string name="58E523F8">"Estação
+Construir estação para carregar / descarregar trens"</string>
+    <string name="593A1197">"A passarela aumentará a velocidade de embarque e desembarque dos passageiros"</string>
+    <string name="5B9167E5">"Clareira"</string>
+    <string name="5C8B6F49">"Ponte
+Construir ponte ferroviária"</string>
+    <string name="6006AACC">"Controles básicos
+
+Se você esperar até o final de cada tutorial,
+haverá algo para ajudá-lo a
+iniciar o seu negócio #ADB05942
+␣"</string>
+    <string name="61C75B30">"Sobrescrever"</string>
+    <string name="6250F142">"Serraria a vapor"</string>
+    <string name="6441EB70">"Distância de renderização de objetos, Detalhes"</string>
+    <string name="649DB091">"Português do Brasil"</string>
+    <string name="6867A393">"Garagem
+Construir garagem para comprar novos trens"</string>
+    <string name="6A123F11">"Novo arquivo"</string>
+    <string name="6A67A394">"Túnel
+Construir túnel em encosta rochosa"</string>
+    <string name="6A67A493">"Plantar / Cultivar Pinheiro"</string>
+    <string name="6D9BA9F8">"Estocagem"</string>
+    <string name="70064764">"Conectado com sucesso ao servidor"</string>
+    <string name="73DCBDD0">"Atualização da garagem grande. Desbloqueia estágio bônus de vagões."</string>
+    <string name="7453595A">"Trator
+Limpar área selecionada"</string>
+    <string name="74535A5D">"Minimapa"</string>
+    <string name="7453695D">"Estatísticas"</string>
+    <string name="747A4752">"Embarcando"</string>
+    <string name="7485D559">"Servidor iniciado com sucesso"</string>
+    <string name="75F422A3">"Lugar desmatado para armazenar troncos derrubados.
+Aumenta a taxa de produção em 50%."</string>
+    <string name="761375CC">"Manter a nova resolução?"</string>
+    <string name="7729A42C">"Novo trem"</string>
+    <string name="77578EEE">"Clicando no ícone do vagão escolhido
+você o comprará imediatamente
+
+Compre o vagão Lumber 3 vezes #B5430B28
+␣"</string>
+    <string name="7782F954">"Tipo de ponte"</string>
+    <string name="78041687">"Ferrovia eletrificada
+Limite de velocidade elevado.
+Catenária suspensa."</string>
+    <string name="782DFC0A">"Remover
+Remover peças da via"</string>
+    <string name="7878DCF0">"Salvar jogo
+com o mesmo nome"</string>
+    <string name="788DD10D">"Essa foi fácil...
+
+Agora tente olhar ao redor.
+
+Pressione e segure o [botão do meio do mouse]
+e mova o mouse para todos os lados."</string>
+    <string name="78BBC234">"Agora selecione a ferramenta para construir ferrovia
+é o ícone destacado #02D833B5
+␣"</string>
+    <string name="79ABC123">"Galpão de manutenção."</string>
+    <string name="7A134323">"Fábrica de carros"</string>
+    <string name="7C35AB81">"Ponte de aço suspensa"</string>
+    <string name="7D2CD6A2">"Forno a carvão"</string>
+    <string name="813DF00C">"Resolução"</string>
+    <string name="81647CA0">"Para comprar vagões
+primeiro você precisa abrir os detalhes da garagem.
+
+Clique na garagem que você construiu.
+%0
+E deve haver uma janela com detalhes da garagem.
+␣"</string>
+    <string name="82536E16">"Escritório para seus engenheiros desenvolverem novas locomotivas. Desbloqueia o 2º estágio de pequenas locomotivas a vapor."</string>
+    <string name="82CC017A">"Sistema"</string>
+    <string name="842DFC20">"Sons"</string>
+    <string name="84411CCA">"Modo janela"</string>
+    <string name="8451DFFC">"Muito bem! Você cumpriu a tarefa.
+Você pode tentar também Aumentar #9862ABCC ou Nivelar a partir da altitude selecionada #C5A0E0B8.
+
+Colete sua recompensa.
+␣"</string>
+    <string name="8456AA0C">"Você tem certeza?"</string>
+    <string name="8754DFFC">"Conquistas"</string>
+    <string name="876AAC01">"Configurar jogo"</string>
+    <string name="887DF359">"Autor deste jogo"</string>
+    <string name="88998108">"Agora posicione a Estação
+Segurando e movendo o [botão esquerdo do mouse]
+Em algum lugar na área do mapa destacado."</string>
+    <string name="88998109">"Perfeito, nós temos uma floresta próxima.
+
+Nós precismos de uma Segunda Estação próxima da serraria,
+
+novamente segurando o [botão esquerdo do mouse] e movendo
+colocaremos em algum lugar na área destacada do mapa.
+␣"</string>
+    <string name="88CCDD20">"Multiplayer"</string>
+    <string name="88CCDD21">"Comece um novo jogo multiplayer 
+assim você poderá convidar os seus amigos para jogarem juntos em um mapa."</string>
+    <string name="88DFC552">"Novo processo produtivo"</string>
+    <string name="89867134">"Construir infraestrutura de estrada"</string>
+    <string name="8A2CB42D">"Fábrica de cimento"</string>
+    <string name="8A6B8EA4">"Monotrilho
+Ferrovia especial
+para trens muito rápidos."</string>
+    <string name="8BA355B4">"O hotel aumentará o número máximo de passageiros que poderão aguardar nesta estação."</string>
+    <string name="8D7072C8">"O depósito aumentará a capacidade máxima de armazenamento desta estação."</string>
+    <string name="91C012A1">"Ajustar velocidade do cursor"</string>
+    <string name="91E5B675">"Armazém de madeira"</string>
+    <string name="94213448">"Bem-vindo ao Mashinky!
+
+Você é o dono de um
+#59E16819 Empresa de transporte.
+Você construirá estradas e vias, pesquisará e comprará as últimas tecnologias e transporá mercadorias e passageiros. Seu objetivo é construir um império de transporte e ganhar tantos tokens quanto forem possíveis. 
+Boa sorte!
+␣"</string>
+    <string name="94E911A9">"Sala de espera"</string>
+    <string name="96749FF9">"Fábrica de motores"</string>
+    <string name="97179E32">"Acomoda trabalhadores de serraria. Aumenta a produção."</string>
+    <string name="98433200">"Passageiro"</string>
+    <string name="98433201">"Saco de correio"</string>
+    <string name="98433202">"Barril de Óleo"</string>
+    <string name="98433203">"Urânio"</string>
+    <string name="98433204">"Tora"</string>
+    <string name="98433205">"Tábua"</string>
+    <string name="98433206">"Barril de Diesel"</string>
+    <string name="98433207">"Minério de Ferro"</string>
+    <string name="98433208">"Carvão"</string>
+    <string name="98433209">"Calcário"</string>
+    <string name="9843320A">"Lingote de ferro"</string>
+    <string name="9843320B">"Hastes de aço"</string>
+    <string name="9843320C">"Supercondutor"</string>
+    <string name="9843320D">"Saco de Cimento"</string>
+    <string name="9843320E">"Cobalto"</string>
+    <string name="9843320F">"Ouro"</string>
+    <string name="98433210">"Ferramentas"</string>
+    <string name="98433211">"Maquinário"</string>
+    <string name="98433212">"Motores"</string>
+    <string name="98433213">"Mercadorias"</string>
+    <string name="98433300">"Token de dinheiro"</string>
+    <string name="98433301">"Token de tecnologia da madeira"</string>
+    <string name="98433302">"Token de tecnologia do carvão"</string>
+    <string name="98433303">"Token de tecnologia do ferro"</string>
+    <string name="98433304">"Token de tecnologia do diesel"</string>
+    <string name="98433305">"Token de tecnologia do aço"</string>
+    <string name="98433306">"Token de tecnologia da eletricidade"</string>
+    <string name="98433307">"Token de tecnologia do concreto"</string>
+    <string name="98433308">"Token de tecnologia de supercondutor"</string>
+    <string name="98632FD0">"Esquema 0 usará o botão [direito do mouse] para mover a câmera e botão [do meio do mouse] para girar."</string>
+    <string name="98632FD1">"Esquema 1 usará o botão [direito do mouse] para mover a câmera e botão [do meio do mouse] para girar."</string>
+    <string name="987ADC00">"Armazém pequeno"</string>
+    <string name="988DC00C">"Sala da caldeira"</string>
+    <string name="993EEDF1">"Inverter movimento horizontal do mouse"</string>
+    <string name="996654DD">"Mundo"</string>
+    <string name="998DCC4A">"Salvar automaticamente"</string>
+    <string name="999CDCCC">"Agora a parte difícil :) Com o [botão esquerdo do mouse], tente
+conectar estas estações com a via #02D833B5
+
+
+Não se preocupe, é de graça, por isso, tome o tempo que for preciso.
+Você pode usar o trator #516EE71F para apagar os quadrados do mapa
+Abaixando ou reduzindo a elevação do terreno #9862ABCC # 1A49118F, ou você pode
+usar o trator na estação e começar novamente.
+␣"</string>
+    <string name="9A21115B">"Banco"</string>
+    <string name="9A25C899">"Manufatura de metais"</string>
+    <string name="9C07CBA1">"Nova garagem"</string>
+    <string name="9E8701EA">"Mina de carvão"</string>
+    <string name="A3247122">"Cidade"</string>
+    <string name="A4275F23">"Armazena alimentos para animais da floresta e equipamentos para manejo florestal. Aumenta a produção de toras."</string>
+    <string name="A743D57C">"Floresta"</string>
+    <string name="AADB12FF">"Lanchonete para os passageiros. 
+Aumenta o lucro em 20% por cada passageiro que sai desta estação."</string>
+    <string name="AC191250">"Fábrica de ferramentas"</string>
+    <string name="ACD5578D">"Recomendado para o primeiro jogo!"</string>
+    <string name="ACD5578E">"Configuração de mapa recomendada para o primeiro jogo."</string>
+    <string name="AD7ABAD5">"Graças às plataformas elevadas e mais seguras,
+todos os trens poderão passar pela estação
+sem limite de velocidade."</string>
+    <string name="AF637137">"Loja de presentes no local, permitindo que a serraria venda produtos diretamente."</string>
+    <string name="B743477C">"Serraria"</string>
+    <string name="BA399391">"O guindaste aumentará a velocidade de carga e descarga de materiais."</string>
+    <string name="BA8F15F2">"Produz"</string>
+    <string name="BA933199">"Loja de brinquedos"</string>
+    <string name="BCBC478B">"Perfeito, agora escolha aba para novos motores.
+Clique em #7EFC708B destacado
+␣"</string>
+    <string name="BDE23947">"Estacionamento"</string>
+    <string name="C0A22B27">"Galpão para armazenamento e reparação de lâmpadas de mineração, aumentará a taxa de produção em 20%."</string>
+    <string name="C4024142">"Túnel"</string>
+    <string name="C687098A">"Receita"</string>
+    <string name="CA0CAF44">"Perfeito. Vamos comprar um trem
+
+Você precisa cancelar a colocação do trilho primeiro
+para isso, [clique com o botão direito do mouse] ou feche a categoria #02D833B5.
+
+Clique na garagem que você construiu aqui
+%0
+E deve haver uma janela com detalhes da garagem."</string>
+    <string name="CCF97333">"Albergue"</string>
+    <string name="CD349CF9">"OK"</string>
+    <string name="D01144DF">"Linha de produção"</string>
+    <string name="D21ABDC2">"Informações da sua companhia"</string>
+    <string name="D432477C">"Postar"</string>
+    <string name="D8B4B050">"Woow, você fez isso!
+Parabéns!
+
+Agora, a partir deste menu ferrovia escolha Garagem #EAEB89AA.
+
+Garagem é onde você pode construir um novo trem,
+Modificar a ordem dos vagões e assim por diante.
+␣"</string>
+    <string name="D9175222">"Excluir"</string>
+    <string name="D9FC03AD">"Tokens"</string>
+    <string name="DA21CC99">"Mina de cobalto"</string>
+    <string name="DBC87933">"Escoramento de túneis"</string>
+    <string name="DC400F11">"1"</string>
+    <string name="DC400F12">"km/h"</string>
+    <string name="DCCABCDE">"Iniciar edito de mapas e cenários
+Construção livre e tokens ilimitados"</string>
+    <string name="DCF050C9">"Ferrovia
+Tipo de trilhos básicos.
+Limite mínimo de velocidade."</string>
+    <string name="DDCC4412">"Créditos"</string>
+    <string name="DE9DEA0C">"Configurações"</string>
+    <string name="DE9DEA0D">"Configuração de idiomas, gráficos, jogo e sons"</string>
+    <string name="DFC07DCC">"Armazém"</string>
+    <string name="E042AC64">"Ferrovia de alta velocidade
+Ferrovia melhorada
+Limite de velocidade elevado."</string>
+    <string name="E536A12B">"Processo"</string>
+    <string name="E5693D66">"Vender"</string>
+    <string name="E7432F56">"Aceita"</string>
+    <string name="E7452728">"Lista de trens"</string>
+    <string name="E7CA232D">"Salvar"</string>
+    <string name="E8442739">"Tecnologia"</string>
+    <string name="E8452629">"Semáforo ferroviário
+Construir ou alterar um semáforo ferroviário"</string>
+    <string name="E8452728">"Ferrovia eletrificada
+Construir infraestrutura ferroviária."</string>
+    <string name="E8452739">"Via de maglev
+Construir infraestrutura ferroviária."</string>
+    <string name="E8552719">"Player de música"</string>
+    <string name="E8652729">"Multiplayer"</string>
+    <string name="EEEEE178">"Você vai comprar imediatamente o motor
+clicando no botão.
+
+Compre um Porter #9DD80B63
+␣"</string>
+    <string name="F011298E">"Extensões / Mods"</string>
+    <string name="F1BFF6A3">"Alta velocidade
+Construir infraestrutura ferroviária."</string>
+    <string name="F20F2654">"Arquivo"</string>
+    <string name="F44789CA">"Para construir o trilho entre eles
+Escolha a categoria Ferrovia.
+É o ícone destacado #02D833B5 no painel superior.
+␣"</string>
+    <string name="F682A214">"Tutorial"</string>
+    <string name="F87D32D0">"Girar por [pressione o botão do meio do mouse] / [M]"</string>
+    <string name="F87D32D1">"Girar por [pressione o botão direito do mouse] / [M]"</string>
+    <string name="FC1DADA4">"Atualização da garagem. Aqui são produzidas locomotivas a vapor mais rápidas. Desbloqueia o estágio de bônus de pequenas locomotivas a vapor."</string>
+    <string name="FC4D911B">"Prédio"</string>
+    <string name="FD2D97CB">"Uma instalação florestal especial onde as árvores crescem
+protegidas dos animais e do clima.
+Aumenta a produção de toras"</string>
+    <string name="FDD0E90A">"Taxa de produção"</string>
+    <string name="FFB125D1">"Ponte de madeira"</string>
+</resources>
